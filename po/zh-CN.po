@@ -6414,6 +6414,12 @@ msgstr "提供更新的插件在其所在行中有 **Check now** 按钮。Plugin
 msgid "Nothing is installed until you click **Update**. Statscraft then downloads the new program, checks it against the checksum the plugin gave, puts it in place of the old one and decorates the tables again. If any step fails, the old program stays."
 msgstr "在您点击 **Update** 之前，不会安装任何内容。之后 Statscraft 会下载新程序，用插件提供的校验和进行核对，替换旧程序，并重新装饰表格。任何一步失败，都会保留旧程序。"
 
+msgid "On a shared computer"
+msgstr "在共用的计算机上 {#on-a-shared-computer}"
+
+msgid "Your list of plugins is part of your own Statscraft settings, so on a computer with several user accounts each user adds the plugins they want. Statscraft runs a plugin from the folder its program file is in, and another user can add the same file only if they can read it: files in your Downloads or Documents folder are usually yours alone. To share a plugin, have an administrator put its program in a folder that every user can read and only administrators can change, such as a folder under `C:\\Program Files` on Windows. Each user then adds it from there. **Update** cannot replace a program in such a folder, so the old version stays until the administrator puts the new one in its place."
+msgstr "插件列表属于您自己的 Statscraft 设置，因此在有多个用户账户的计算机上，每个用户都要自己添加需要的插件。Statscraft 从插件程序文件所在的文件夹运行插件，其他用户只有在能读取该文件时才能添加同一个文件：您的下载（Downloads）或文档（Documents）文件夹中的文件通常只有您自己能读取。要共享插件，请让管理员把插件程序放到所有用户都能读取、但只有管理员能修改的文件夹中，例如 Windows 上 `C:\\Program Files` 下的某个文件夹。然后每个用户从那里添加它。**Update** 无法替换这种文件夹中的程序，因此旧版本会一直保留，直到管理员把新版本放到原来的位置。"
+
 msgid "Plugins without the window"
 msgstr "不使用窗口运行插件 {#plugins-without-the-window}"
 
