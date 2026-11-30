@@ -108,7 +108,7 @@ msgid "**Small steps.** A session keeps the data between runs, so an agent works
 msgstr "**小步推进。** 会话在多次运行之间保留数据，因此智能体可以分步工作。检查在副本上运行，不写入任何内容；运行失败时也不会改变任何内容。"
 
 msgid "**You watch and stay in charge.** The agent's work shows in the window as it happens, and Undo takes a step back."
-msgstr "**您可以随时查看并掌控一切。** 智能体的操作会实时显示在窗口中，**Undo** 可以撤销一步。"
+msgstr "**您可以随时查看并掌控一切。** 智能体的操作会实时显示在窗口中，Undo 可以撤销一步。"
 
 msgid "Run `statscraft connect` once to add Statscraft to the AI agents on your computer. [Statscraft for AI agents](ai-agents.md) says how an agent should work, and [Connect your AI agent](connect.md) says what the command changes."
 msgstr "运行一次 `statscraft connect`，即可将 Statscraft 添加到您计算机上的 AI 智能体中。[面向 AI 智能体的 Statscraft](ai-agents.md) 说明智能体应如何工作，[连接您的 AI 智能体](connect.md) 说明该命令会更改哪些内容。"
