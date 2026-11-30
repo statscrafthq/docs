@@ -50,866 +50,11 @@ msgstr "插件"
 msgid "Reference"
 msgstr "参考"
 
-msgid "Commands"
-msgstr "命令"
-
-msgid "Data files and dictionary"
-msgstr "数据文件和数据字典"
-
-msgid "GET"
-msgstr "GET"
-
-msgid "GET DATA"
-msgstr "GET DATA"
-
-msgid "GET TRANSLATE"
-msgstr "GET TRANSLATE"
-
-msgid "GET STATA"
-msgstr "GET STATA"
-
-msgid "IMPORT"
-msgstr "IMPORT"
-
-msgid "SYSFILE INFO"
-msgstr "SYSFILE INFO"
-
-msgid "SAVE"
-msgstr "SAVE"
-
-msgid "SAVE TRANSLATE"
-msgstr "SAVE TRANSLATE"
-
-msgid "EXPORT"
-msgstr "EXPORT"
-
-msgid "XSAVE"
-msgstr "XSAVE"
-
-msgid "NEW FILE"
-msgstr "NEW FILE"
-
-msgid "ADD FILES"
-msgstr "ADD FILES"
-
-msgid "MATCH FILES"
-msgstr "MATCH FILES"
-
-msgid "STAR JOIN"
-msgstr "STAR JOIN"
-
-msgid "UPDATE"
-msgstr "UPDATE"
-
-msgid "COMPARE DATASETS"
-msgstr "COMPARE DATASETS"
-
-msgid "VARIABLE LABELS"
-msgstr "VARIABLE LABELS"
-
-msgid "VALUE LABELS"
-msgstr "VALUE LABELS"
-
-msgid "MISSING VALUES"
-msgstr "MISSING VALUES"
-
-msgid "VARIABLE LEVEL"
-msgstr "VARIABLE LEVEL"
-
-msgid "VARIABLE WIDTH"
-msgstr "VARIABLE WIDTH"
-
-msgid "FORMATS"
-msgstr "FORMATS"
-
-msgid "PRINT FORMATS"
-msgstr "PRINT FORMATS"
-
-msgid "WRITE FORMATS"
-msgstr "WRITE FORMATS"
-
-msgid "RENAME VARIABLES"
-msgstr "RENAME VARIABLES"
-
-msgid "DELETE VARIABLES"
-msgstr "DELETE VARIABLES"
-
-msgid "SORT CASES"
-msgstr "SORT CASES"
-
-msgid "SORT VARIABLES"
-msgstr "SORT VARIABLES"
-
-msgid "WEIGHT"
-msgstr "WEIGHT"
-
-msgid "AGGREGATE"
-msgstr "AGGREGATE"
-
-msgid "VARSTOCASES"
-msgstr "VARSTOCASES"
-
-msgid "CASESTOVARS"
-msgstr "CASESTOVARS"
-
-msgid "FLIP"
-msgstr "FLIP"
-
-msgid "ADD VALUE LABELS"
-msgstr "ADD VALUE LABELS"
-
-msgid "FILE LABEL"
-msgstr "FILE LABEL"
-
-msgid "DOCUMENT"
-msgstr "DOCUMENT"
-
-msgid "ADD DOCUMENT"
-msgstr "ADD DOCUMENT"
-
-msgid "DROP DOCUMENTS"
-msgstr "DROP DOCUMENTS"
-
-msgid "VARIABLE ROLE"
-msgstr "VARIABLE ROLE"
-
-msgid "VARIABLE ALIGNMENT"
-msgstr "VARIABLE ALIGNMENT"
-
-msgid "VARIABLE ATTRIBUTE"
-msgstr "VARIABLE ATTRIBUTE"
-
-msgid "DATAFILE ATTRIBUTE"
-msgstr "DATAFILE ATTRIBUTE"
-
-msgid "ALTER TYPE"
-msgstr "ALTER TYPE"
-
-msgid "APPLY DICTIONARY"
-msgstr "APPLY DICTIONARY"
-
-msgid "DATA LIST"
-msgstr "DATA LIST"
-
-msgid "BEGIN DATA"
-msgstr "BEGIN DATA"
-
-msgid "MATRIX DATA"
-msgstr "MATRIX DATA"
-
-msgid "INPUT PROGRAM"
-msgstr "INPUT PROGRAM"
-
-msgid "END INPUT PROGRAM"
-msgstr "END INPUT PROGRAM"
-
-msgid "END CASE"
-msgstr "END CASE"
-
-msgid "END FILE"
-msgstr "END FILE"
-
-msgid "REREAD"
-msgstr "REREAD"
-
-msgid "REPEATING DATA"
-msgstr "REPEATING DATA"
-
-msgid "FILE TYPE"
-msgstr "FILE TYPE"
-
-msgid "RECORD TYPE"
-msgstr "RECORD TYPE"
-
-msgid "END FILE TYPE"
-msgstr "END FILE TYPE"
-
-msgid "SPLIT FILE"
-msgstr "SPLIT FILE"
-
-msgid "FILTER"
-msgstr "FILTER"
-
-msgid "TEMPORARY"
-msgstr "TEMPORARY"
-
-msgid "N OF CASES"
-msgstr "N OF CASES"
-
-msgid "N"
-msgstr "N"
-
-msgid "SAMPLE"
-msgstr "SAMPLE"
-
-msgid "BOOTSTRAP"
-msgstr "BOOTSTRAP"
-
-msgid "Transformations"
-msgstr "数据转换"
-
-msgid "COMPUTE"
-msgstr "COMPUTE"
-
-msgid "IF"
-msgstr "IF"
-
-msgid "DO IF"
-msgstr "DO IF"
-
-msgid "ELSE IF"
-msgstr "ELSE IF"
-
-msgid "ELSE"
-msgstr "ELSE"
-
-msgid "END IF"
-msgstr "END IF"
-
-msgid "RECODE"
-msgstr "RECODE"
-
-msgid "COUNT"
-msgstr "COUNT"
-
-msgid "SELECT IF"
-msgstr "SELECT IF"
-
-msgid "STRING"
-msgstr "STRING"
-
-msgid "NUMERIC"
-msgstr "NUMERIC"
-
-msgid "LEAVE"
-msgstr "LEAVE"
-
-msgid "EXECUTE"
-msgstr "EXECUTE"
-
-msgid "DO REPEAT"
-msgstr "DO REPEAT"
-
-msgid "LOOP"
-msgstr "LOOP"
-
-msgid "END LOOP"
-msgstr "END LOOP"
-
-msgid "BREAK"
-msgstr "BREAK"
-
-msgid "VECTOR"
-msgstr "VECTOR"
-
-msgid "AUTORECODE"
-msgstr "AUTORECODE"
-
-msgid "RANK"
-msgstr "RANK"
-
-msgid "DATE"
-msgstr "DATE"
-
-msgid "PRINT"
-msgstr "PRINT"
-
-msgid "PRINT EJECT"
-msgstr "PRINT EJECT"
-
-msgid "PRINT SPACE"
-msgstr "PRINT SPACE"
-
-msgid "WRITE"
-msgstr "WRITE"
-
-msgid "CLEAR TRANSFORMATIONS"
-msgstr "CLEAR TRANSFORMATIONS"
-
-msgid "Procedures"
-msgstr "过程"
-
-msgid "FREQUENCIES"
-msgstr "FREQUENCIES"
-
-msgid "DESCRIPTIVES"
-msgstr "DESCRIPTIVES"
-
-msgid "CROSSTABS"
-msgstr "CROSSTABS"
-
-msgid "MULT RESPONSE"
-msgstr "MULT RESPONSE"
-
-msgid "MEANS"
-msgstr "MEANS"
-
-msgid "SUMMARIZE"
-msgstr "SUMMARIZE"
-
-msgid "OLAP CUBES"
-msgstr "OLAP CUBES"
-
-msgid "CODEBOOK"
-msgstr "CODEBOOK"
-
-msgid "VALIDATEDATA"
-msgstr "VALIDATEDATA"
-
-msgid "T-TEST"
-msgstr "T-TEST"
-
-msgid "ONEWAY"
-msgstr "ONEWAY"
-
-msgid "CORRELATIONS"
-msgstr "CORRELATIONS"
-
-msgid "NONPAR CORR"
-msgstr "NONPAR CORR"
-
-msgid "PARTIAL CORR"
-msgstr "PARTIAL CORR"
-
-msgid "NPAR TESTS"
-msgstr "NPAR TESTS"
-
-msgid "NPTESTS"
-msgstr "NPTESTS"
-
-msgid "PROPORTIONS"
-msgstr "PROPORTIONS"
-
-msgid "EXAMINE"
-msgstr "EXAMINE"
-
-msgid "REGRESSION"
-msgstr "REGRESSION"
-
-msgid "RELIABILITY"
-msgstr "RELIABILITY"
-
-msgid "WEIGHTED KAPPA"
-msgstr "WEIGHTED KAPPA"
-
-msgid "FLEISS MULTIRATER KAPPA"
-msgstr "FLEISS MULTIRATER KAPPA"
-
-msgid "RATIO STATISTICS"
-msgstr "RATIO STATISTICS"
-
-msgid "BAYES ONESAMPLE"
-msgstr "BAYES ONESAMPLE"
-
-msgid "BAYES RELATED"
-msgstr "BAYES RELATED"
-
-msgid "BAYES INDEPENDENT"
-msgstr "BAYES INDEPENDENT"
-
-msgid "BAYES CORRELATION"
-msgstr "BAYES CORRELATION"
-
-msgid "BAYES ANOVA"
-msgstr "BAYES ANOVA"
-
-msgid "BAYES REGRESSION"
-msgstr "BAYES REGRESSION"
-
-msgid "BAYES REPEATED"
-msgstr "BAYES REPEATED"
-
-msgid "BAYES LOGLINEAR"
-msgstr "BAYES LOGLINEAR"
-
-msgid "POWER MEANS ONESAMPLE"
-msgstr "POWER MEANS ONESAMPLE"
-
-msgid "POWER MEANS INDEPENDENT"
-msgstr "POWER MEANS INDEPENDENT"
-
-msgid "POWER MEANS RELATED"
-msgstr "POWER MEANS RELATED"
-
-msgid "POWER PROPORTIONS ONESAMPLE"
-msgstr "POWER PROPORTIONS ONESAMPLE"
-
 msgid "POWER PROPORTIONS INDEPENDENT"
 msgstr "POWER PROPORTIONS INDEPENDENT"
 
-msgid "POWER PROPORTIONS RELATED"
-msgstr "POWER PROPORTIONS RELATED"
-
-msgid "POWER ONEWAY ANOVA"
-msgstr "POWER ONEWAY ANOVA"
-
-msgid "POWER PEARSON ONESAMPLE"
-msgstr "POWER PEARSON ONESAMPLE"
-
-msgid "POWER SPEARMAN ONESAMPLE"
-msgstr "POWER SPEARMAN ONESAMPLE"
-
-msgid "POWER PARTIALCORR"
-msgstr "POWER PARTIALCORR"
-
-msgid "POWER UNIVARIATE LINEAR"
-msgstr "POWER UNIVARIATE LINEAR"
-
-msgid "SIMPLAN"
-msgstr "SIMPLAN"
-
-msgid "SIMRUN"
-msgstr "SIMRUN"
-
-msgid "BEGIN EXPR"
-msgstr "BEGIN EXPR"
-
-msgid "END EXPR"
-msgstr "END EXPR"
-
-msgid "FACTOR"
-msgstr "FACTOR"
-
-msgid "QUICK CLUSTER"
-msgstr "QUICK CLUSTER"
-
-msgid "CLUSTER"
-msgstr "CLUSTER"
-
-msgid "TWOSTEP CLUSTER"
-msgstr "TWOSTEP CLUSTER"
-
-msgid "DMCLUSTER"
-msgstr "DMCLUSTER"
-
-msgid "DETECTANOMALY"
-msgstr "DETECTANOMALY"
-
-msgid "OPTIMAL BINNING"
-msgstr "OPTIMAL BINNING"
-
-msgid "KNN"
-msgstr "KNN"
-
-msgid "NAIVEBAYES"
-msgstr "NAIVEBAYES"
-
-msgid "AIM"
-msgstr "AIM"
-
-msgid "SELECTPRED"
-msgstr "SELECTPRED"
-
-msgid "RESPONSE RATE"
-msgstr "RESPONSE RATE"
-
-msgid "ADP"
-msgstr "ADP"
-
-msgid "PROXIMITIES"
-msgstr "PROXIMITIES"
-
-msgid "PROXSCAL"
-msgstr "PROXSCAL"
-
-msgid "PREFSCAL"
-msgstr "PREFSCAL"
-
-msgid "ALSCAL"
-msgstr "ALSCAL"
-
-msgid "ORTHOPLAN"
-msgstr "ORTHOPLAN"
-
-msgid "PLANCARDS"
-msgstr "PLANCARDS"
-
-msgid "CONJOINT"
-msgstr "CONJOINT"
-
-msgid "DISCRIMINANT"
-msgstr "DISCRIMINANT"
-
-msgid "CORRESPONDENCE"
-msgstr "CORRESPONDENCE"
-
-msgid "MULTIPLE CORRESPONDENCE"
-msgstr "MULTIPLE CORRESPONDENCE"
-
-msgid "CATPCA"
-msgstr "CATPCA"
-
-msgid "CATREG"
-msgstr "CATREG"
-
-msgid "HOMALS"
-msgstr "HOMALS"
-
-msgid "PRINCALS"
-msgstr "PRINCALS"
-
-msgid "OVERALS"
-msgstr "OVERALS"
-
-msgid "ANACOR"
-msgstr "ANACOR"
-
-msgid "LOGISTIC REGRESSION"
-msgstr "LOGISTIC REGRESSION"
-
-msgid "DMLOGISTIC"
-msgstr "DMLOGISTIC"
-
-msgid "NOMREG"
-msgstr "NOMREG"
-
-msgid "MVA"
-msgstr "MVA"
-
-msgid "HILOGLINEAR"
-msgstr "HILOGLINEAR"
-
-msgid "GENLOG"
-msgstr "GENLOG"
-
-msgid "PROBIT"
-msgstr "PROBIT"
-
-msgid "CURVEFIT"
-msgstr "CURVEFIT"
-
-msgid "WLS"
-msgstr "WLS"
-
-msgid "MULTIPLE IMPUTATION"
-msgstr "MULTIPLE IMPUTATION"
-
-msgid "PLUM"
-msgstr "PLUM"
-
-msgid "QUANTILE REGRESSION"
-msgstr "QUANTILE REGRESSION"
-
-msgid "PLS"
-msgstr "PLS"
-
-msgid "GENLIN"
-msgstr "GENLIN"
-
-msgid "UNIANOVA"
-msgstr "UNIANOVA"
-
-msgid "GLM"
-msgstr "GLM"
-
-msgid "MANOVA"
-msgstr "MANOVA"
-
-msgid "MIXED"
-msgstr "MIXED"
-
-msgid "VARCOMP"
-msgstr "VARCOMP"
-
-msgid "GENLINMIXED"
-msgstr "GENLINMIXED"
-
-msgid "COXREG"
-msgstr "COXREG"
-
-msgid "TIME PROGRAM"
-msgstr "TIME PROGRAM"
-
-msgid "CLEAR TIME PROGRAM"
-msgstr "CLEAR TIME PROGRAM"
-
-msgid "ANOVA"
-msgstr "ANOVA"
-
-msgid "TREE"
-msgstr "TREE"
-
-msgid "DMTREE"
-msgstr "DMTREE"
-
-msgid "MLP"
-msgstr "MLP"
-
-msgid "RBF"
-msgstr "RBF"
-
-msgid "GRAPH"
-msgstr "GRAPH"
-
-msgid "GGRAPH"
-msgstr "GGRAPH"
-
-msgid "BEGIN GPL"
-msgstr "BEGIN GPL"
-
-msgid "IGRAPH"
-msgstr "IGRAPH"
-
-msgid "XGRAPH"
-msgstr "XGRAPH"
-
-msgid "PPLOT"
-msgstr "PPLOT"
-
-msgid "NPPLOT"
-msgstr "NPPLOT"
-
-msgid "ROC"
-msgstr "ROC"
-
-msgid "DMROC"
-msgstr "DMROC"
-
-msgid "ROC ANALYSIS"
-msgstr "ROC ANALYSIS"
-
-msgid "SPCHART"
-msgstr "SPCHART"
-
-msgid "KM"
-msgstr "KM"
-
-msgid "K-M"
-msgstr "K-M"
-
-msgid "SURVIVAL"
-msgstr "SURVIVAL"
-
-msgid "REPORT"
-msgstr "REPORT"
-
-msgid "MATRIX"
-msgstr "MATRIX"
-
-msgid "Time series"
-msgstr "时间序列"
-
-msgid "TSET"
-msgstr "TSET"
-
-msgid "TSHOW"
-msgstr "TSHOW"
-
-msgid "CREATE"
-msgstr "CREATE"
-
-msgid "ACF"
-msgstr "ACF"
-
-msgid "PACF"
-msgstr "PACF"
-
-msgid "CCF"
-msgstr "CCF"
-
-msgid "SEASON"
-msgstr "SEASON"
-
-msgid "PREDICT"
-msgstr "PREDICT"
-
-msgid "EXSMOOTH"
-msgstr "EXSMOOTH"
-
-msgid "ARIMA"
-msgstr "ARIMA"
-
-msgid "AREG"
-msgstr "AREG"
-
-msgid "SPECTRA"
-msgstr "SPECTRA"
-
-msgid "2SLS"
-msgstr "2SLS"
-
-msgid "TSMODEL"
-msgstr "TSMODEL"
-
-msgid "TSAPPLY"
-msgstr "TSAPPLY"
-
-msgid "TSPLOT"
-msgstr "TSPLOT"
-
-msgid "CASEPLOT"
-msgstr "CASEPLOT"
-
 msgid "Custom tables"
 msgstr "自定义表格"
-
-msgid "CTABLES"
-msgstr "CTABLES"
-
-msgid "DMTABLES"
-msgstr "DMTABLES"
-
-msgid "MRSETS"
-msgstr "MRSETS"
-
-msgid "Complex samples"
-msgstr "复杂抽样"
-
-msgid "CSPLAN"
-msgstr "CSPLAN"
-
-msgid "CSSELECT"
-msgstr "CSSELECT"
-
-msgid "CSDESCRIPTIVES"
-msgstr "CSDESCRIPTIVES"
-
-msgid "CSTABULATE"
-msgstr "CSTABULATE"
-
-msgid "CSGLM"
-msgstr "CSGLM"
-
-msgid "CSLOGISTIC"
-msgstr "CSLOGISTIC"
-
-msgid "CSORDINAL"
-msgstr "CSORDINAL"
-
-msgid "CSCOXREG"
-msgstr "CSCOXREG"
-
-msgid "Macros, files and session"
-msgstr "宏、文件和会话"
-
-msgid "DEFINE"
-msgstr "DEFINE"
-
-msgid "INSERT"
-msgstr "INSERT"
-
-msgid "INCLUDE"
-msgstr "INCLUDE"
-
-msgid "BEGIN PROGRAM"
-msgstr "BEGIN PROGRAM"
-
-msgid "SET"
-msgstr "SET"
-
-msgid "SHOW"
-msgstr "SHOW"
-
-msgid "PRESERVE"
-msgstr "PRESERVE"
-
-msgid "RESTORE"
-msgstr "RESTORE"
-
-msgid "CACHE"
-msgstr "CACHE"
-
-msgid "CD"
-msgstr "CD"
-
-msgid "PROCEDURE OUTPUT"
-msgstr "PROCEDURE OUTPUT"
-
-msgid "FILE HANDLE"
-msgstr "FILE HANDLE"
-
-msgid "DATASET NAME"
-msgstr "DATASET NAME"
-
-msgid "DATASET ACTIVATE"
-msgstr "DATASET ACTIVATE"
-
-msgid "DATASET COPY"
-msgstr "DATASET COPY"
-
-msgid "DATASET DECLARE"
-msgstr "DATASET DECLARE"
-
-msgid "DATASET CLOSE"
-msgstr "DATASET CLOSE"
-
-msgid "DATASET DISPLAY"
-msgstr "DATASET DISPLAY"
-
-msgid "USE"
-msgstr "USE"
-
-msgid "DISPLAY"
-msgstr "DISPLAY"
-
-msgid "LIST"
-msgstr "LIST"
-
-msgid "TITLE"
-msgstr "TITLE"
-
-msgid "SUBTITLE"
-msgstr "SUBTITLE"
-
-msgid "ECHO"
-msgstr "ECHO"
-
-msgid "ERASE"
-msgstr "ERASE"
-
-msgid "PERMISSIONS"
-msgstr "PERMISSIONS"
-
-msgid "HOST"
-msgstr "HOST"
-
-msgid "OUTPUT NEW"
-msgstr "OUTPUT NEW"
-
-msgid "OUTPUT NAME"
-msgstr "OUTPUT NAME"
-
-msgid "OUTPUT ACTIVATE"
-msgstr "OUTPUT ACTIVATE"
-
-msgid "OUTPUT CLOSE"
-msgstr "OUTPUT CLOSE"
-
-msgid "OUTPUT DISPLAY"
-msgstr "OUTPUT DISPLAY"
-
-msgid "OUTPUT EXPORT"
-msgstr "OUTPUT EXPORT"
-
-msgid "OUTPUT SAVE"
-msgstr "OUTPUT SAVE"
-
-msgid "OUTPUT OPEN"
-msgstr "OUTPUT OPEN"
-
-msgid "OUTPUT MODIFY"
-msgstr "OUTPUT MODIFY"
-
-msgid "OMS"
-msgstr "OMS"
-
-msgid "OMSEND"
-msgstr "OMSEND"
-
-msgid "OMSINFO"
-msgstr "OMSINFO"
-
-msgid "OMSLOG"
-msgstr "OMSLOG"
-
-msgid "BEGIN CHART"
-msgstr "BEGIN CHART"
-
-msgid "FINISH"
-msgstr "FINISH"
-
-msgid "General rules of the language"
-msgstr "语言的通用规则"
 
 msgid "Command line help"
 msgstr "命令行帮助"
@@ -917,14 +62,56 @@ msgstr "命令行帮助"
 msgid "Changelog"
 msgstr "更新日志"
 
-msgid "Statscraft"
-msgstr "Statscraft"
-
 msgid "Statscraft is a free, open-source statistics package for the social sciences, built AI-native from the first line. It reads .sav files and runs your existing syntax, on Windows, macOS and Linux. Two programs written in Rust share one engine: the command line `statscraft` and the desktop window `statscraft-gui`."
 msgstr "Statscraft 是一款面向社会科学的免费开源统计软件，从第一行代码起就为 AI 智能体而设计。它读取 .sav 文件，运行您现有的语法，支持 Windows、macOS 和 Linux。两个用 Rust 编写的程序共用一个引擎：命令行程序 `statscraft` 和桌面窗口程序 `statscraft-gui`。"
 
 msgid "[Download](https://statscraft.org/download.html) · [Documentation](https://docs.statscraft.org) · [Website](https://statscraft.org)"
 msgstr "[下载](https://statscraft.org/download.html) · [文档](https://docs.statscraft.org) · [网站](https://statscraft.org)"
+
+msgid "![The output window of Statscraft: a custom table of satisfaction and channels by region, with significance letters](images/output-window.png)"
+msgstr "![Statscraft 的输出窗口：按地区显示满意度和渠道的自定义表格，带有显著性字母](images/output-window.png)"
+
+msgid "Install"
+msgstr "安装 {#install}"
+
+msgid "Download the package for your system from the [download page](https://statscraft.org/download.html); each one holds the window and the command line."
+msgstr "从[下载页面](https://statscraft.org/download.html)下载适合您系统的安装包；每个安装包都包含窗口程序和命令行。"
+
+msgid "**Windows:** run the `setup.exe`. It installs for your user and needs no administrator rights. A `.zip` without an installer is there too."
+msgstr "**Windows：** 运行 `setup.exe`。它只为您的用户安装，不需要管理员权限。另外也提供不带安装程序的 `.zip`。"
+
+msgid "**macOS:** unpack the `.tar.gz` and drag `Statscraft.app` to Applications. The first time, allow it under System Settings > Privacy & Security."
+msgstr "**macOS：** 解压 `.tar.gz`，然后把 `Statscraft.app` 拖到“应用程序”文件夹。首次启动时，请在 System Settings > Privacy & Security 中允许它运行。"
+
+msgid "**Debian and Ubuntu:** `sudo apt install ./statscraft_X_amd64.deb`"
+msgstr "**Debian 和 Ubuntu：** `sudo apt install ./statscraft_X_amd64.deb`"
+
+msgid "**Other Linux:** unpack the `.tar.gz` into `~/.local` ([the steps](install.md#other-linux))."
+msgstr "**其他 Linux：** 将 `.tar.gz` 解压到 `~/.local`（[具体步骤](install.md#other-linux)）。"
+
+msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.55.0/CONTRIBUTING.md#build-from-source)."
+msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.55.0/CONTRIBUTING.md#build-from-source)。"
+
+msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.55.0/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
+msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.55.0/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
+
+msgid "Why use it with an AI agent"
+msgstr "为什么与 AI 智能体一起使用 {#why-use-it-with-an-ai-agent}"
+
+msgid "**Everything is syntax.** An agent writes commands you can read, save, run again and share, not clicks nobody can replay."
+msgstr "**一切都是语法。** 智能体编写的是您可以阅读、保存、再次运行和分享的命令，而不是没有人能重现的点击操作。"
+
+msgid "**Results an agent can read.** Every result comes back as JSON with the raw numbers, and an error names its line and column, often with a hint."
+msgstr "**智能体能读懂的结果。** 每个结果都以 JSON 返回，附带原始数值；出错时会指出所在的行和列，通常还会给出提示。"
+
+msgid "**Small steps.** A session keeps the data between runs, so an agent works in pieces. A check runs on a copy and writes nothing, and a failed run changes nothing."
+msgstr "**小步推进。** 会话在多次运行之间保留数据，因此智能体可以分步工作。检查在副本上运行，不写入任何内容；运行失败时也不会改变任何内容。"
+
+msgid "**You watch and stay in charge.** The agent's work shows in the window as it happens, and Undo takes a step back."
+msgstr "**您可以随时查看并掌控一切。** 智能体的操作会实时显示在窗口中，**Undo** 可以撤销一步。"
+
+msgid "Run `statscraft connect` once to add Statscraft to the AI agents on your computer. [Statscraft for AI agents](ai-agents.md) says how an agent should work, and [Connect your AI agent](connect.md) says what the command changes."
+msgstr "运行一次 `statscraft connect`，即可将 Statscraft 添加到您计算机上的 AI 智能体中。[面向 AI 智能体的 Statscraft](ai-agents.md) 说明智能体应如何工作，[连接您的 AI 智能体](connect.md) 说明该命令会更改哪些内容。"
 
 msgid "What it does"
 msgstr "功能 {#what-it-does}"
@@ -959,9 +146,6 @@ msgstr "状态：早期开发阶段。采用 MIT 许可证。"
 msgid "This page takes you from installing Statscraft to an Excel workbook with a custom table. You work in the window, with a sample file you download below. At the end you see the same work on the command line."
 msgstr "本页带您从安装 Statscraft 开始，直到得到一个含自定义表格的 Excel 工作簿。您在窗口中操作，使用下面下载的示例文件。最后，您会看到在命令行上完成同样的工作。"
 
-msgid "Install"
-msgstr "安装 {#install}"
-
 msgid "Download the package for your system from the [download page](https://statscraft.org/download.html). Each package holds both programs: the window and the `statscraft` command line."
 msgstr "从[下载页面](https://statscraft.org/download.html)下载适合您系统的安装包。每个安装包都包含两个程序：窗口程序和 `statscraft` 命令行。"
 
@@ -971,11 +155,11 @@ msgstr "**Windows。** 运行 `statscraft-X-windows-x86_64-setup.exe`（`X` 为�
 msgid "**macOS.** Double-click `statscraft-X-macos-universal.tar.gz` to unpack it, and drag `Statscraft.app` to **Applications**. The first time you open it, macOS says it cannot verify the app: click **Done**, then open **System Settings > Privacy & Security** and click **Open Anyway** next to the message about Statscraft."
 msgstr "**macOS。** 双击 `statscraft-X-macos-universal.tar.gz` 将其解压，然后把 `Statscraft.app` 拖到 **Applications**。第一次打开时，macOS 会提示无法验证该应用：点击 **Done**，然后打开 **System Settings > Privacy & Security**，在关于 Statscraft 的提示旁点击 **Open Anyway**。"
 
-msgid "**Debian and Ubuntu.** Install the package with `sudo apt install ./statscraft_X_amd64.deb`. Statscraft is then in the applications menu."
-msgstr "**Debian 和 Ubuntu。** 用 `sudo apt install ./statscraft_X_amd64.deb` 安装软件包。之后 Statscraft 会出现在应用程序菜单中。"
+msgid "**Debian and Ubuntu.** Install the package with `sudo apt install ./statscraft_X_amd64.deb`. Statscraft is then in the applications menu. It needs Ubuntu 24.04 or Debian 13, or a later version."
+msgstr "**Debian 和 Ubuntu。** 使用 `sudo apt install ./statscraft_X_amd64.deb` 安装软件包。之后 Statscraft 会出现在应用程序菜单中。它需要 Ubuntu 24.04 或 Debian 13，或更新的版本。"
 
-msgid "**Other Linux.** Unpack the tarball into `~/.local`: `tar -xzf statscraft-X-linux-x86_64.tar.gz --strip-components=1 -C ~/.local`."
-msgstr "**其他 Linux。** 把压缩包解压到 `~/.local`：`tar -xzf statscraft-X-linux-x86_64.tar.gz --strip-components=1 -C ~/.local`。"
+msgid "**Other Linux.** Unpack the tarball into `~/.local`: `mkdir -p ~/.local` and then `tar -xzf statscraft-X-linux-x86_64.tar.gz --strip-components=1 -C ~/.local`. The programs need glibc 2.39 or newer (Fedora 40, for one)."
+msgstr "**其他 Linux。** 将 tarball 解压到 `~/.local`：先运行 `mkdir -p ~/.local`，再运行 `tar -xzf statscraft-X-linux-x86_64.tar.gz --strip-components=1 -C ~/.local`。这些程序需要 glibc 2.39 或更新版本（例如 Fedora 40）。"
 
 msgid "[Install and update](install.md) has the details: the portable Windows version, the command line on macOS, how to uninstall and how updates work."
 msgstr "[安装与更新](install.md)介绍了详细内容：Windows 便携版、macOS 上的命令行、如何卸载以及更新方式。"
@@ -1000,9 +184,6 @@ msgstr "查看变量 {#look-at-the-variables}"
 
 msgid "Click the **Variables** tab. Each row is one variable, with its label, value labels and missing values. This page uses these:"
 msgstr "点击 **Variables** 选项卡。每一行是一个变量，包括其标签、值标签和缺失值。本页使用以下变量："
-
-msgid "Variable"
-msgstr "变量"
 
 msgid "What it holds"
 msgstr "内容"
@@ -1046,35 +227,14 @@ msgstr "点击 **OK**。"
 msgid "An output window opens with the table:"
 msgstr "输出窗口随即打开，显示如下表格："
 
-msgid "Region"
-msgstr "Region"
-
-msgid "Frequency"
-msgstr "Frequency"
-
-msgid "Percent"
-msgstr "Percent"
-
-msgid "Valid Percent"
-msgstr "Valid Percent"
-
-msgid "Cumulative Percent"
-msgstr "Cumulative Percent"
-
 msgid "North"
 msgstr "North"
-
-msgid "75"
-msgstr "75"
 
 msgid "25.0"
 msgstr "25.0"
 
 msgid "South"
 msgstr "South"
-
-msgid "62"
-msgstr "62"
 
 msgid "20.7"
 msgstr "20.7"
@@ -1085,9 +245,6 @@ msgstr "45.7"
 msgid "East"
 msgstr "East"
 
-msgid "81"
-msgstr "81"
-
 msgid "27.0"
 msgstr "27.0"
 
@@ -1097,20 +254,11 @@ msgstr "72.7"
 msgid "West"
 msgstr "West"
 
-msgid "82"
-msgstr "82"
-
 msgid "27.3"
 msgstr "27.3"
 
 msgid "100.0"
 msgstr "100.0"
-
-msgid "Total"
-msgstr "Total"
-
-msgid "300"
-msgstr "300"
 
 msgid "The log under the output shows the command that made it: `FREQUENCIES VARIABLES=region.`"
 msgstr "输出下方的日志显示了生成该表格的命令：`FREQUENCIES VARIABLES=region.`"
@@ -1157,62 +305,14 @@ msgstr "(d)"
 msgid "**Overall satisfaction with the service**"
 msgstr "**Overall satisfaction with the service**"
 
-msgid "Very dissatisfied"
-msgstr "Very dissatisfied"
-
-msgid "4.3%"
-msgstr "4.3%"
-
-msgid "6.9%"
-msgstr "6.9%"
-
-msgid "15.1%"
-msgstr "15.1%"
-
 msgid "d"
 msgstr "d"
-
-msgid "2.6%"
-msgstr "2.6%"
-
-msgid "Dissatisfied"
-msgstr "Dissatisfied"
-
-msgid "20.0%"
-msgstr "20.0%"
-
-msgid "8.6%"
-msgstr "8.6%"
-
-msgid "34.2%"
-msgstr "34.2%"
 
 msgid "b"
 msgstr "b"
 
-msgid "28.9%"
-msgstr "28.9%"
-
-msgid "Neutral"
-msgstr "Neutral"
-
-msgid "15.7%"
-msgstr "15.7%"
-
-msgid "32.8%"
-msgstr "32.8%"
-
-msgid "35.6%"
-msgstr "35.6%"
-
 msgid "a"
 msgstr "a"
-
-msgid "38.2%"
-msgstr "38.2%"
-
-msgid "Satisfied"
-msgstr "Satisfied"
 
 msgid "37.1%"
 msgstr "37.1%"
@@ -1220,38 +320,14 @@ msgstr "37.1%"
 msgid "c d"
 msgstr "c d"
 
-msgid "27.6%"
-msgstr "27.6%"
-
-msgid "12.3%"
-msgstr "12.3%"
-
-msgid "15.8%"
-msgstr "15.8%"
-
-msgid "Very satisfied"
-msgstr "Very satisfied"
-
 msgid "22.9%"
 msgstr "22.9%"
 
 msgid "c"
 msgstr "c"
 
-msgid "24.1%"
-msgstr "24.1%"
-
-msgid "2.7%"
-msgstr "2.7%"
-
-msgid "14.5%"
-msgstr "14.5%"
-
 msgid "**Channels used**"
 msgstr "**Channels used**"
-
-msgid "Website"
-msgstr "Website"
 
 msgid "70.0%"
 msgstr "70.0%"
@@ -1265,9 +341,6 @@ msgstr "78.8%"
 msgid "76.3%"
 msgstr "76.3%"
 
-msgid "Mobile app"
-msgstr "Mobile app"
-
 msgid "24.3%"
 msgstr "24.3%"
 
@@ -1280,9 +353,6 @@ msgstr "31.3%"
 msgid "36.8%"
 msgstr "36.8%"
 
-msgid "Phone"
-msgstr "Phone"
-
 msgid "59.3%"
 msgstr "59.3%"
 
@@ -1292,9 +362,6 @@ msgstr "56.3%"
 msgid "56.6%"
 msgstr "56.6%"
 
-msgid "Store"
-msgstr "Store"
-
 msgid "23.7%"
 msgstr "23.7%"
 
@@ -1303,9 +370,6 @@ msgstr "23.8%"
 
 msgid "21.1%"
 msgstr "21.1%"
-
-msgid "Email"
-msgstr "Email"
 
 msgid "45.7%"
 msgstr "45.7%"
@@ -1502,17 +566,20 @@ msgstr "如果 `~/.local/bin` 还不在 `PATH` 中，请在 `~/.zshrc` 中加入
 msgid "To uninstall, move Statscraft.app to the Bin and delete the `statscraft` file."
 msgstr "要卸载，请把 Statscraft.app 移到废纸篓，并删除 `statscraft` 文件。"
 
+msgid "The package needs Ubuntu 24.04 or Debian 13, or a later version (glibc 2.39 or newer). On an older system `apt` stops with an unmet dependency on `libc6`; [build Statscraft from source](https://github.com/statscrafthq/statscraft/blob/main/CONTRIBUTING.md#build-from-source) there."
+msgstr "该安装包需要 Ubuntu 24.04 或 Debian 13，或更新的版本（glibc 2.39 或更新版本）。在较旧的系统上，`apt` 会因 `libc6` 依赖无法满足而停止；请在该系统上[从源代码构建 Statscraft](https://github.com/statscrafthq/statscraft/blob/main/CONTRIBUTING.md#build-from-source)。"
+
 msgid "Statscraft is then in the applications menu, and .sav, .zsav and .sps files open in the window. To uninstall, run `sudo apt remove statscraft`."
 msgstr "之后 Statscraft 会出现在应用程序菜单中，.sav、.zsav 和 .sps 文件会在窗口中打开。要卸载，请运行 `sudo apt remove statscraft`。"
 
 msgid "Other Linux"
 msgstr "其他 Linux 发行版 {#other-linux}"
 
-msgid "The tarball holds a `bin` and a `share` folder. Unpack it into `~/.local`, then refresh the file types and the applications menu:"
-msgstr "该 tar 包包含 `bin` 和 `share` 两个文件夹。将其解压到 `~/.local`，然后刷新文件类型和应用程序菜单："
+msgid "The tarball holds a `bin` and a `share` folder. The programs need glibc 2.39 or newer (Ubuntu 24.04, Debian 13, Fedora 40 or any later version); an older system says that `GLIBC_2.39` is not found, and Statscraft has to be [built from source](https://github.com/statscrafthq/statscraft/blob/main/CONTRIBUTING.md#build-from-source) there. Unpack the tarball into `~/.local`, then refresh the file types and the applications menu:"
+msgstr "tarball 中包含 `bin` 和 `share` 两个文件夹。这些程序需要 glibc 2.39 或更新版本（Ubuntu 24.04、Debian 13、Fedora 40 或任何更新的版本）；在较旧的系统上会提示找不到 `GLIBC_2.39`，这时需要[从源代码构建](https://github.com/statscrafthq/statscraft/blob/main/CONTRIBUTING.md#build-from-source) Statscraft。将 tarball 解压到 `~/.local`，然后刷新文件类型和应用程序菜单："
 
-msgid "If `update-desktop-database` is missing, skip that line. `~/.local/bin` must be on your `PATH`, which it is on most distributions once the folder exists."
-msgstr "如果没有 `update-desktop-database`，请跳过这一行。`~/.local/bin` 必须在 `PATH` 中；在大多数发行版上，只要该文件夹存在，就已满足这一点。"
+msgid "If `update-desktop-database` is missing, skip that line. `~/.local/bin` must be on your `PATH`, which it is on most distributions once the folder exists. If you have just made the folder, log out and in again; until then run `~/.local/bin/statscraft --version` by its path."
+msgstr "如果没有 `update-desktop-database`，请跳过那一行。`~/.local/bin` 必须在您的 `PATH` 中；在大多数发行版上，只要该文件夹存在就会如此。如果您刚刚创建了这个文件夹，请注销后重新登录；在此之前，请用完整路径运行 `~/.local/bin/statscraft --version`。"
 
 msgid "To uninstall, delete what the tarball put there:"
 msgstr "要卸载，请删除该 tar 包放入的内容："
@@ -1679,6 +746,9 @@ msgstr "File > Close 或窗口的关闭按钮会关闭该数据集。如果其�
 msgid "Closing the last data window does not end the program while other windows are open. Opening a file opens a data window again."
 msgstr "当其他窗口仍打开时，关闭最后一个数据窗口不会退出程序。再次打开文件会重新打开数据窗口。"
 
+msgid "File > New > Data runs `NEW FILE.` and opens an empty data window on the Variables tab. The data open before stays open in its window; active data without a name gets one first (`DATASET NAME DataSet2.` and so on). The first variable named in the Variables tab starts the new dataset, with the next free name (`NUMERIC height (F8.2).` and `DATASET NAME DataSet3.`), so it stays open like a file opened from the window."
+msgstr "File > New > Data 会运行 `NEW FILE.`，并在 Variables 标签页上打开一个空的数据窗口。之前打开的数据仍在自己的窗口中打开；没有名称的活动数据会先得到一个名称（`DATASET NAME DataSet2.` 等）。在 Variables 标签页中命名的第一个变量会以下一个可用名称开始新的数据集（`NUMERIC height (F8.2).` 和 `DATASET NAME DataSet3.`），因此它会像从窗口打开的文件一样保持打开。"
+
 msgid "The Data tab"
 msgstr "Data 标签页 {#the-data-tab}"
 
@@ -1712,6 +782,9 @@ msgstr "编辑 {#editing}"
 msgid "Double-click a cell or press Enter to change it. Enter commits, Escape cancels."
 msgstr "双击单元格或按 Enter 键即可修改。Enter 确认，Escape 取消。"
 
+msgid "An empty row under the last case takes a new one: a value typed there runs `ADD CASE.` and then sets the value, like any edit. The other values of the new case are missing until you type them."
+msgstr "最后一个个案下方的空行用于添加新个案：在那里输入一个值会运行 `ADD CASE.`，然后像任何编辑一样设置该值。在您输入之前，新个案的其他值都是缺失值。"
+
 msgid "Delete with whole columns selected asks to delete those variables."
 msgstr "选中整列时按 Delete，会询问是否删除这些变量。"
 
@@ -1742,11 +815,20 @@ msgstr "在单元格上拖动会选中该区块。在列名或行号上拖动会
 msgid "Ctrl+C copies the selection as tab-separated text, with the variable names as the first line, for a spreadsheet or a text editor. One cell copies as its text alone. More than two million cells are not copied."
 msgstr "Ctrl+C 将所选内容复制为制表符分隔的文本，第一行为变量名，可粘贴到电子表格或文本编辑器中。单个单元格只复制其文本。超过两百万个单元格时不会复制。"
 
+msgid "Ctrl+V, or Paste in the menu of a cell, puts tab-separated text from the clipboard into the cells from the selected one on. Each cell is read as if you had typed it, a paste below the last case adds the cases it needs, and one Ctrl+Z takes the whole paste back. A cell that does not fit its variable stops the paste, and the status line names its row and variable. A paste takes at most 200,000 cells, and fewer in a file of very many cases."
+msgstr "Ctrl+V 或单元格菜单中的 Paste 会把剪贴板中以制表符分隔的文本，从选中的单元格开始放入各单元格。每个单元格都按您手动输入的方式读取；粘贴到最后一个个案之下时会添加所需的个案；按一次 Ctrl+Z 即可撤销整个粘贴。如果某个单元格不符合其变量，粘贴会停止，状态栏会指出它所在的行和变量。一次粘贴最多 200,000 个单元格，在个案非常多的文件中会更少。"
+
+msgid "**Fill handle**: a small square on the lower right corner of the selected cells. Drag it over more cells, down, up, right or left (within the cases and variables the data has), and the selection goes on over them. Numbers that step by the same amount continue the series (1, 2, 3 goes on 4, 5; dates a day apart go on by the day), a lone number or any other cells are repeated over and over. It is a paste of those values: each cell is read as if you had typed it, a cell that does not fit its variable stops the whole fill, and one Ctrl+Z takes it back. Hold the handle below or above the cells and the grid scrolls on, faster the further out the pointer is, so a fill can reach cases far off screen; selecting by dragging scrolls the same way, and so does dragging along the column headers (sideways) or the row numbers (up and down) to select columns or rows. The same from syntax, for the cases 5 to 20 of x going on from 3 by 2: `IF ($CASENUM >= 5 AND $CASENUM <= 20) x = 3 + ($CASENUM - 4) * 2.`"
+msgstr "**填充柄**：选中单元格右下角的小方块。把它向下、向上、向右或向左拖过更多单元格（在数据已有的个案和变量范围内），选区就会延续到这些单元格上。按相同步长变化的数字会延续数列（1、2、3 会继续为 4、5；相隔一天的日期会按天继续），单个数字或其他单元格则会重复填充。这相当于粘贴这些值：每个单元格都按您手动输入的方式读取，只要有一个单元格不符合其变量，整个填充就会停止，按一次 Ctrl+Z 即可撤销。把填充柄拖到单元格下方或上方并按住，网格会继续滚动，指针离得越远滚动越快，因此填充可以到达屏幕外很远的个案；拖动选择时也会这样滚动，沿列标题（横向）或行号（纵向）拖动以选择列或行时也是如此。用语法实现同样的操作，例如让 x 的第 5 到第 20 个个案从 3 开始、步长为 2：`IF ($CASENUM >= 5 AND $CASENUM <= 20) x = 3 + ($CASENUM - 4) * 2.`"
+
 msgid "The Variables tab"
 msgstr "Variables 标签页 {#the-variables-tab}"
 
 msgid "One row per variable, with these columns: name, type, format, width, decimals, label, value labels, missing values, columns (the display width, as wide as the Data tab shows it), alignment, measure and role. A variable without an alignment or role in the file shows numbers to the right, strings to the left and the role Input."
 msgstr "每个变量一行，包含以下列：名称、类型、格式、宽度、小数位、标签、值标签、缺失值、列宽（显示宽度，与 Data 标签页中显示的宽度相同）、对齐方式、测量级别和角色。文件中未设置对齐方式或角色的变量，数字靠右、字符串靠左，角色为 Input。"
+
+msgid "An empty row under the last variable makes a new one: type a name in its Name field and press Enter. That runs `NUMERIC name (F8.2).`, and the variable goes at the end; change its type, label and the rest in its row as for any variable. The empty data window has this row too, so the program started without a file, or File > New > Data, takes variables at once."
+msgstr "最后一个变量下方的空行用于新建变量：在其 Name 字段中输入名称并按 Enter。这会运行 `NUMERIC name (F8.2).`，该变量放在最后；像其他变量一样，在它的行中更改类型、标签等。空的数据窗口也有这一行，因此不带文件启动程序，或使用 File > New > Data 后，可以立即添加变量。"
 
 msgid "Changing a field"
 msgstr "修改字段 {#changing-a-field}"
@@ -1817,14 +899,20 @@ msgstr "Rename（重命名）。"
 msgid "Insert variable before: a new numeric variable `new_1`."
 msgstr "Insert variable before：插入一个新的数值变量 `new_1`。"
 
-msgid "Copy, Delete."
-msgstr "Copy、Delete。"
+msgid "Filter by values...: lists the distinct values of the variable with their counts (up to 2,000), a search box and a check box for each; Check shown and Uncheck shown act on the values the search shows. OK keeps the cases with a checked value through a filter variable, so no case is deleted, for example `COMPUTE filter_$ = (ANY(region, 'north', 'east')).` then `FILTER BY filter_$.`. From the command line or MCP, FREQUENCIES gives the same list of values and counts, and the syntax is the same."
+msgstr "Filter by values...：列出该变量的不同值及其计数（最多 2,000 个），并提供一个搜索框和每个值的复选框；Check shown 和 Uncheck shown 作用于搜索显示的值。OK 通过一个过滤变量保留带有已勾选值的个案，因此不会删除任何个案，例如 `COMPUTE filter_$ = (ANY(region, 'north', 'east')).` 然后 `FILTER BY filter_$.`。在命令行或 MCP 中，FREQUENCIES 给出相同的值和计数列表，语法也相同。"
+
+msgid "Change to numeric, on a text column whose values are all plain numbers (such a column shows `(123)` after its name): runs `ALTER TYPE` with a format that holds every value, and blank values become missing. Ctrl+Z brings the text back. The same columns carry `numbers_as_text` in `describe` on the command line and in MCP."
+msgstr "Change to numeric，适用于所有值都是普通数字的字符串列（这样的列在名称后显示 `(123)`）：运行 `ALTER TYPE`，使用能容纳所有值的格式，空白值变为缺失值。按 Ctrl+Z 可恢复为文本。在命令行和 MCP 中，这些列在 `describe` 中带有 `numbers_as_text`。"
+
+msgid "Copy, Paste (from the first case of the first column), Delete."
+msgstr "Copy、Paste（从第一列的第一个个案开始）、Delete。"
 
 msgid "**On a cell**:"
 msgstr "**在单元格上**："
 
-msgid "Copy, Edit, Clear value."
-msgstr "Copy、Edit、Clear value。"
+msgid "Copy, Paste, Edit, Clear value."
+msgstr "Copy、Paste、Edit、Clear value。"
 
 msgid "Only cases where the variable has this value: a filter that leaves the other cases out of analyses (`FILTER BY`). It compares the stored value, not the rounded one shown."
 msgstr "Only cases where the variable has this value：一个将其他个案排除在分析之外的过滤器（`FILTER BY`）。它比较的是存储的值，而不是显示的四舍五入值。"
@@ -1838,11 +926,11 @@ msgstr "Keep only cases where...：打开 Select Cases，以删除其他个案�
 msgid "Sort ascending or descending by the variable."
 msgstr "按该变量升序或降序排序。"
 
-msgid "**On a row number**: Copy, or Delete case."
-msgstr "**在行号上**：Copy 或 Delete case。"
+msgid "**On a row number**: Copy, Paste (from the first variable of the first case), or Delete case."
+msgstr "**在行号上**：Copy、Paste（从第一个个案的第一个变量开始）或 Delete case。"
 
-msgid "**In the Variables tab**, the menu on row numbers is the one of the column names. On a cell it starts with Edit for that field."
-msgstr "**在 Variables 标签页中**，行号上的菜单与列名上的菜单相同。在单元格上，菜单以该字段的 Edit 开头。"
+msgid "**In the Variables tab**, the menu on row numbers is the one of the column names, without Paste. On a cell it starts with Edit for that field."
+msgstr "**在 Variables 标签页中**，行号上的菜单与列名上的菜单相同，只是没有 Paste。在单元格上，菜单以该字段的 Edit 开头。"
 
 msgid "How the items behave:"
 msgstr "菜单项的行为："
@@ -2321,8 +1409,8 @@ msgstr "**Open data...**、**Save data**、**Save data as...** 和 **Export data
 msgid "**Apply Data Dictionary...** copies labels, formats and missing values from another data file ([APPLY DICTIONARY](commands/apply-dictionary.md))."
 msgstr "**Apply Data Dictionary...** 从另一个数据文件复制标签、格式和缺失值（[APPLY DICTIONARY](commands/apply-dictionary.md)）。"
 
-msgid "**New > Syntax** and **New > Output**, **Open syntax...**, **Open output...** and **Recent files**."
-msgstr "**New > Syntax** 和 **New > Output**、**Open syntax...**、**Open output...** 以及 **Recent files**。"
+msgid "**New > Data**, **New > Syntax** and **New > Output**, **Open syntax...**, **Open output...** and **Recent files**."
+msgstr "**New > Data**、**New > Syntax** 和 **New > Output**、**Open syntax...**、**Open output...** 以及 **Recent files**。"
 
 msgid "**Save syntax**, **Save syntax as...**, **Save output**, **Save output as...** and **Export...** (see [Saving output](#saving-output) and [Exporting all output](#exporting-all-output))."
 msgstr "**Save syntax**、**Save syntax as...**、**Save output**、**Save output as...** 和 **Export...**（参见[保存输出](#saving-output)和[导出全部输出](#exporting-all-output)）。"
@@ -2581,9 +1669,6 @@ msgstr "贝叶斯相关、方差分析、回归和表格"
 
 msgid "[BAYES CORRELATION](commands/bayes-correlation.md), [BAYES ANOVA](commands/bayes-anova.md), [BAYES REGRESSION](commands/bayes-regression.md), [BAYES REPEATED](commands/bayes-repeated.md), [BAYES LOGLINEAR](commands/bayes-loglinear.md)"
 msgstr "[BAYES CORRELATION](commands/bayes-correlation.md), [BAYES ANOVA](commands/bayes-anova.md), [BAYES REGRESSION](commands/bayes-regression.md), [BAYES REPEATED](commands/bayes-repeated.md), [BAYES LOGLINEAR](commands/bayes-loglinear.md)"
-
-msgid "Custom Tables"
-msgstr "Custom Tables"
 
 msgid "tables of counts, percentages and means, with significance tests; see [Custom tables](#custom-tables)"
 msgstr "计数、百分比和均值的表格，带有显著性检验；参见[自定义表格](#自定义表格)"
@@ -3431,6 +2516,12 @@ msgstr "设置 {#settings}"
 msgid "Edit > Settings holds every setting of the window in one dialog, with its sections in a list on the left. A change applies at once and is saved. **Close** or Escape closes the dialog."
 msgstr "Edit > Settings 在一个对话框中包含窗口的全部设置，各部分列在左侧的列表中。更改会立即生效并保存。**Close** 或 Escape 关闭对话框。"
 
+msgid "**Language**"
+msgstr "**Language**（语言）"
+
+msgid "**Language of the window**: **System** (the default), **English**, **Español**, **Português (Brasil)**, **Deutsch** or **Français**. See [The language of the window](#the-language-of-the-window)."
+msgstr "**Language of the window**（窗口语言）：**System**（默认）、**English**、**Español**、**Português (Brasil)**、**Deutsch** 或 **Français**。请参阅[窗口的语言](#the-language-of-the-window)。"
+
 msgid "**Editor**"
 msgstr "**Editor**"
 
@@ -3475,6 +2566,36 @@ msgstr "**Plugins**"
 
 msgid "The installed plugins, programs that color and comment the cells of custom tables, in the order they run. See [Plugins](plugins.md)."
 msgstr "已安装的插件，即为自定义表格的单元格着色和添加批注的程序，按运行顺序排列。参见[插件](plugins.md)。"
+
+msgid "The language of the window"
+msgstr "窗口的语言 {#the-language-of-the-window}"
+
+msgid "The window speaks English, Spanish, Brazilian Portuguese, German or French. Edit > Settings > Language chooses:"
+msgstr "窗口支持英语、西班牙语、巴西葡萄牙语、德语和法语。在 Edit > Settings > Language 中选择："
+
+msgid "**System** (the default) follows the language of the computer: Spanish, Brazilian Portuguese, German or French when the system is set to one of them, English otherwise."
+msgstr "**System**（默认）跟随计算机的语言：系统设置为西班牙语、巴西葡萄牙语、德语或法语时使用该语言，否则使用英语。"
+
+msgid "**English**, **Español**, **Português (Brasil)**, **Deutsch** or **Français** keeps that language whatever the system says."
+msgstr "**English**、**Español**、**Português (Brasil)**、**Deutsch** 或 **Français**：无论系统如何设置，都保持该语言。"
+
+msgid "The menus, the toolbars, the status bar, the Settings dialog, the headers and right-click menus of the grids, and the OK, Paste, Reset and Cancel buttons of the dialogs change as soon as you choose; there is no need to start again."
+msgstr "菜单、工具栏、状态栏、Settings 对话框、网格的标题和右键菜单，以及对话框中的 OK、Paste、Reset 和 Cancel 按钮，会在您选择后立即切换，无需重新启动。"
+
+msgid "A few things stay the same in every language:"
+msgstr "有几样内容在所有语言中都保持不变："
+
+msgid "Syntax: its commands and keywords, and the syntax the dialogs write and paste."
+msgstr "语法：其命令和关键字，以及对话框编写和粘贴的语法。"
+
+msgid "The contents of output tables and the messages of the commands."
+msgstr "输出表格的内容和命令的消息。"
+
+msgid "The command line and the MCP server, which AI agents read."
+msgstr "命令行和 MCP 服务器，AI 智能体读取的就是它们。"
+
+msgid "Names of variables, files, datasets and commands, and the name Statscraft."
+msgstr "变量、文件、数据集和命令的名称，以及 Statscraft 这个名称。"
 
 msgid "What the window remembers"
 msgstr "窗口记住的内容 {#what-the-window-remembers}"
@@ -3835,20 +2956,11 @@ msgstr "代码"
 msgid "When"
 msgstr "情形"
 
-msgid "0"
-msgstr "0"
-
 msgid "success, including runs with warnings"
 msgstr "成功，包括带有警告的运行"
 
-msgid "1"
-msgstr "1"
-
 msgid "the syntax, the run, a file or a session failed; also `plan` and `db` when they print `\"ok\":false`"
 msgstr "语法、运行、文件或会话失败；`plan` 和 `db` 打印 `\"ok\":false` 时也是如此"
-
-msgid "2"
-msgstr "2"
 
 msgid "the command line itself is wrong: an unknown flag, a missing value, flags that conflict"
 msgstr "命令行本身有误：未知选项、缺少值、选项相互冲突"
@@ -4957,6 +4069,12 @@ msgstr "`variables[].missing_values`, `missing_range`"
 msgid "the user-missing values: up to three values, or a `[low, high]` range"
 msgstr "用户缺失值：最多三个值，或一个 `[low, high]` 范围"
 
+msgid "`variables[].numbers_as_text`"
+msgstr "`variables[].numbers_as_text`"
+
+msgid "on a text variable whose values are all plain numbers: the format that `ALTER TYPE name (format).` gives it, for example `F7.2`. Absent otherwise; a value with a leading zero (a code such as `01234`), a currency sign or an exponent is not a plain number, so one such value ends the offer. Blank values would become system-missing. The session's `SET DECIMAL` decides the decimal mark"
+msgstr "适用于所有值都是普通数字的字符串变量：即 `ALTER TYPE name (format).` 会给它的格式，例如 `F7.2`。其他情况下不出现；带前导零的值（例如 `01234` 这样的代码）、带货币符号或指数的值都不是普通数字，只要有一个这样的值，就不会提供此项。空白值会变为系统缺失值。小数点符号由会话的 `SET DECIMAL` 决定"
+
 msgid "`n_valid`, `n_system_missing`, `n_user_missing`"
 msgstr "`n_valid`, `n_system_missing`, `n_user_missing`"
 
@@ -5558,8 +4676,8 @@ msgstr "每个请求都必须携带该令牌；不带令牌的请求会被拒绝
 msgid "Requests larger than 64 MB are refused."
 msgstr "大于 64 MB 的请求会被拒绝。"
 
-msgid "When the window closes, it removes its file."
-msgstr "窗口关闭时，会删除它的文件。"
+msgid "When the window closes, it removes its file. With two windows open the later one holds the file, so the command line and MCP talk to it; when it closes, the file goes back to the earlier window if that one is still open."
+msgstr "窗口关闭时会删除它的文件。如果打开了两个窗口，后打开的窗口持有该文件，命令行和 MCP 会与它通信；它关闭后，如果先打开的窗口仍然开着，文件会回到那个窗口。"
 
 msgid "What this means in practice: any program running as you can drive the window, just as it could run `statscraft` itself. Syntax sent to the window can do what syntax can do: read files, and write files with `SAVE` or `AGGREGATE OUTFILE`. The same connection lets a program read and change the text of your syntax windows, open .sps files in new ones, and save a syntax window to a file; saving does not replace another existing file unless the request says so. Treat an agent that can use `-s gui` like an agent that can run commands in your shell."
 msgstr "这在实际中意味着：任何以您的身份运行的程序都可以驱动窗口，正如它也可以直接运行 `statscraft` 一样。发送到窗口的语法可以做语法能做的一切：读取文件，以及用 `SAVE` 或 `AGGREGATE OUTFILE` 写入文件。同一连接还允许程序读取和更改您语法窗口中的文本、在新窗口中打开 .sps 文件，以及将语法窗口保存到文件；除非请求明确要求，保存不会覆盖另一个已存在的文件。请像对待能在您的 shell 中运行命令的智能体一样，对待能使用 `-s gui` 的智能体。"

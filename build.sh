@@ -27,10 +27,11 @@ gh api "repos/$repo/tarball/$tag" | tar -xz -C "$dl/source" --strip-components=1
 cp -R "$dl/source/docs/." "$src/"
 # The README up to its list of documents is the start page; the sidebar replaces that list.
 # The README's one sentence naming other packages (there for search) stays out of the site.
-# The sample folder's README is no page of the site, so the start page links to it on GitHub.
+# The sample folder's README and CONTRIBUTING.md are no pages of the site, so the start page links to them on GitHub.
 awk '/^## Documentation/ { exit } { print }' "$dl/source/README.md" |
   sed -e 's/It is an alternative to [^:]*: it reads/It reads/' -e '/](README\.[a-zA-Z-]*\.md)/d' \
-    -e "s#](docs/sample/README\.md)#](https://github.com/$repo/tree/$tag/docs/sample)#" > "$src/index.md"
+    -e "s#](docs/sample/README\.md)#](https://github.com/$repo/tree/$tag/docs/sample)#" \
+    -e "s|](CONTRIBUTING\.md|](https://github.com/$repo/blob/$tag/CONTRIBUTING.md|g" > "$src/index.md"
 # The changelog without an empty "Unreleased" heading.
 awk '/^## Unreleased$/ { held = 1; next }
      held && /^$/ { next }
