@@ -9,6 +9,10 @@
       out stays English (msgstr = msgid), so the next jobs run does not offer it again. A translated
       heading gets the English page's anchor, so links between pages keep working.
 
+  python3 -I po/i18n.py report messages.pot po/zh-CN.po [po/xx.po ...]
+      Counts the paragraphs of the guides each .po file does not translate yet, per page, and lists
+      them, as warnings (GitHub Actions annotations when run there). Always exits 0; build.sh runs it.
+
 messages.pot comes from the assembled English pages (build.sh, then the xgettext renderer; see README.md).
 """
 import html, json, os, re, sys
@@ -77,7 +81,31 @@ def write_po(path, entries, lang):
             f.write(f"\nmsgid {quote(msgid)}\nmsgstr {quote(msgstr)}\n")
 
 
+def report(pot, pos):
+    """Prints, per language and page, the guide paragraphs a .po file leaves open."""
+    gha = os.environ.get("GITHUB_ACTIONS") == "true"
+    for po in pos:
+        lang = os.path.basename(po)[:-3]
+        done = {m: s for m, s, _ in parse(po)}
+        todo = [(p, m) for p, m in guide_messages(pot) if not done.get(m)]
+        if not todo:
+            print(f"{lang}: every paragraph of the guides is translated")
+            continue
+        pages = {p: sum(1 for q, _ in todo if q == p) for p in GUIDES if any(q == p for q, _ in todo)}
+        print(f"warning: {lang}: {len(todo)} paragraph{'s' * (len(todo) != 1)} not translated: "
+              + ", ".join(f"{p} {n}" for p, n in pages.items()), file=sys.stderr)
+        for page, n in pages.items():
+            if gha:
+                print(f"::warning title={lang} {page}.md::{n} paragraph{'s' * (n != 1)} not translated")
+            for p, m in todo:
+                if p == page:
+                    line = " ".join(m.split())
+                    print(f"  {lang} {page}: {line[:100]}{'...' if len(line) > 100 else ''}", file=sys.stderr)
+
+
 def main():
+    if sys.argv[1:2] == ["report"]:
+        return report(sys.argv[2], sys.argv[3:])
     cmd, pot, po = sys.argv[1:4]
     lang = os.path.basename(po)[:-3]
     done = {m: s for m, s, _ in parse(po)} if os.path.exists(po) else {}

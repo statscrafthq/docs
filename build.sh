@@ -146,6 +146,18 @@ for po in "$root"/po/*.po; do
     "${MDBOOK:-mdbook}" build -d "$out/html/$lang" "$root"
 done
 
+# What the translations do not cover yet, per language and page: a warning, never a failure, so a
+# release shows what to translate next (README.md, Translations).
+if compgen -G "$root/po/*.po" > /dev/null; then
+  xgettext=${MDBOOK_XGETTEXT:-$(dirname "$(command -v "${MDBOOK_GETTEXT:-mdbook-gettext}")")/mdbook-xgettext}
+  if MDBOOK_OUTPUT="{\"xgettext\": {\"pot-file\": \"messages.pot\", \"command\": \"$xgettext\"}}" \
+      "${MDBOOK:-mdbook}" build -d "$out/pot" "$root" > /dev/null 2>&1; then
+    python3 -I "$root/po/i18n.py" report "$out/pot/messages.pot" "$root"/po/*.po
+  else
+    echo "warning: could not list the untranslated paragraphs (mdbook-xgettext failed)" >&2
+  fi
+fi
+
 # Every internal link and #anchor in the site must resolve.
 python3 -I - "$out/html" <<'EOF'
 import os, re, sys

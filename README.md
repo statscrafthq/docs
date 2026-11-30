@@ -25,7 +25,7 @@ The site is written to `build/html`. The build fails when a command's help canno
 
 The guides and the start page are also published in Simplified Chinese at `/zh-CN/`. Each `po/<language>.po` file gives one more site under `/<language>/`, built with the `gettext` preprocessor of [mdbook-i18n-helpers](https://github.com/google/mdbook-i18n-helpers) (Apache-2.0, a build tool like mdBook; set `MDBOOK_GETTEXT` to its `mdbook-gettext` binary if it is not on PATH). A paragraph the .po file does not translate stays English, so a release that changes the English text never breaks the translated site; the command pages, the command line help and the changelog stay English. `po/glossary-zh-CN.md` holds the terms. `theme/languages.js` lists the languages for the links in the menu bar.
 
-After a release, to translate what changed:
+Every build ends by counting, for each language and page, the paragraphs of the guides its .po file does not translate yet, and lists them as warnings (in the Docs workflow, as annotations on the run); the build never fails on them. After a release, to translate what changed:
 
 ```
 ./build.sh                                                     # the English pages in build/src
