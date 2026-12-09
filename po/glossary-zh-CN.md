@@ -23,13 +23,17 @@ The terms the Simplified Chinese pages use. Written by us; a native speaker revi
 | active dataset | 活动数据集 |
 | agent, AI agent | 智能体，AI 智能体 |
 | analysis of variance | 方差分析 |
+| audit row | 审计行 |
 | axis | 坐标轴 |
 | boxplot | 箱图 |
 | case | 个案 |
+| catalog (database) | 目录表 |
+| category set (multiple response) | 类别集 |
 | category | 类别 |
 | cell | 单元格 |
 | chart | 图表 |
 | checksum | 校验和 |
+| code mode | 代码模式 |
 | column | 列 |
 | command | 命令 |
 | command line | 命令行 |
@@ -41,6 +45,7 @@ The terms the Simplified Chinese pages use. Written by us; a native speaker revi
 | dataset | 数据集 |
 | dendrogram | 树状图 |
 | designated output window | 指定输出窗口 |
+| dichotomy set (multiple response) | 二分集 |
 | dictionary | 数据字典 |
 | exit code | 退出代码 |
 | extension | 扩展 |
@@ -71,6 +76,7 @@ The terms the Simplified Chinese pages use. Written by us; a native speaker revi
 | row | 行 |
 | run (a command) | 运行 |
 | sample file | 示例文件 |
+| sandbox | 沙箱 |
 | scale variable | 尺度变量 |
 | session | 会话 |
 | sheet | 工作表 |
@@ -88,6 +94,7 @@ The terms the Simplified Chinese pages use. Written by us; a native speaker revi
 | tab (Data, Variables) | 标签页 |
 | tool (MCP) | 工具 |
 | tooltip | 提示框 |
+| trail (where a run keeps its syntax) | 语法记录（trail） |
 | transaction | 事务 |
 | undo, redo | 撤销，重做 |
 | user-missing | 用户缺失值 |
@@ -98,3 +105,4 @@ The terms the Simplified Chinese pages use. Written by us; a native speaker revi
 | weight, weighting | 权重，加权 |
 | window (the desktop program) | 窗口 |
 | workbook | 工作簿 |
+| working set (Dolt) | 工作集 |

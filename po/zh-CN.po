@@ -90,10 +90,10 @@ msgid "**Other Linux:** unpack the `.tar.gz` into `~/.local` ([the steps](instal
 msgstr "**其他 Linux：** 将 `.tar.gz` 解压到 `~/.local`（[具体步骤](install.md#other-linux)）。"
 
 msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.62.0/CONTRIBUTING.md#build-from-source)."
-msgstr ""
+msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.62.0/CONTRIBUTING.md#build-from-source)。"
 
 msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.62.0/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
-msgstr ""
+msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.62.0/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
 
 msgid "Why use it with an AI agent"
 msgstr "为什么与 AI 智能体一起使用 {#why-use-it-with-an-ai-agent}"
@@ -1377,7 +1377,7 @@ msgid "A multiple response set is one question with several answers allowed, sto
 msgstr "多重响应集是允许多选的一道问题，存储为多个变量。在示例文件中，五个是/否变量记录客户使用了哪些渠道，多重响应集 `$channels` 将它们组合在一起。"
 
 msgid "Define a set with **Data > Define Multiple Response Sets...**. A dichotomy set counts one value (such as 1 for \"used\") across its variables. A category set gathers the codes of several variables (first answer, second answer and so on). Saving the data keeps the set in the file. The dialog lists the sets already in the dataset under **Defined sets** with their type, label and variables. Click a set or **Edit** to load it into the form, change it and save it under the same name."
-msgstr ""
+msgstr "使用 **Data > Define Multiple Response Sets...** 定义多重响应集。二分集在其变量中统计一个值（例如表示“使用过”的 1）。类别集汇集多个变量的代码（第一个答案、第二个答案等）。保存数据时，多重响应集会保存在文件中。对话框在 **Defined sets** 下列出数据集中已有的多重响应集，以及它们的类型、标签和变量。单击一个多重响应集或 **Edit**，即可将其载入表单，修改后以同一名称保存。"
 
 msgid "Put the set in **Rows** or **Columns** like a variable. Each answer becomes a row or column."
 msgstr "像变量一样将多重响应集放入 **Rows** 或 **Columns**。每个答案成为一行或一列。"
@@ -3227,13 +3227,13 @@ msgid "`statscraft mcp` serves describe, help, check and run as MCP tools over s
 msgstr "`statscraft mcp` 通过标准输入和标准输出将 describe、help、check 和 run 作为 MCP 工具提供，供启动本地 MCP 服务器的智能体应用使用。它一直运行，直到应用关闭连接。[MCP 服务器](mcp.md)列出了这些工具，并说明其会话保存在何处。"
 
 msgid "code"
-msgstr ""
+msgstr "code"
 
 msgid "`statscraft code FILE` runs a JavaScript async arrow function as the MCP tool `run_code` does ([Code mode](mcp.md#code-mode)): every MCP tool is a function of the object `statscraft`, with the same arguments, the same default session `work` and the same file sessions as `statscraft mcp`. Give `-` for FILE to read the script from standard input."
-msgstr ""
+msgstr "`statscraft code FILE` 像 MCP 工具 `run_code` 那样运行一个 JavaScript 异步箭头函数（[代码模式](mcp.md#code-mode)）：每个 MCP 工具都是对象 `statscraft` 的一个函数，参数相同，默认会话同样是 `work`，文件会话也与 `statscraft mcp` 相同。FILE 给 `-` 时从标准输入读取脚本。"
 
 msgid "It prints what the function returns as pretty JSON and writes the `console.log` lines to standard error. With `--json` it prints the whole reply instead: `ok`, `value`, `logs` and `error`. When the script throws or reaches a limit, it writes `error: line L, column C: MESSAGE` to standard error and exits with 1."
-msgstr ""
+msgstr "它把函数的返回值打印为格式化的 JSON，并把 `console.log` 的各行写到标准错误输出。加 `--json` 时，它改为打印完整的回复：`ok`、`value`、`logs` 和 `error`。脚本抛出异常或达到限制时，它向标准错误输出写入 `error: line L, column C: MESSAGE`，并以 1 退出。"
 
 msgid "JSON output"
 msgstr "JSON 输出 {#json-output}"
@@ -4260,10 +4260,10 @@ msgstr ""
 "```"
 
 msgid "Reading from syntax"
-msgstr ""
+msgstr "从语法读取 {#reading-from-syntax}"
 
 msgid "Syntax reads a stored dataset as the active dataset with [GET DATA /TYPE=OPENSTATSPEC](commands/get-data.md), so `run`, the window and the MCP server reach the same databases:"
-msgstr ""
+msgstr "语法用 [GET DATA /TYPE=OPENSTATSPEC](commands/get-data.md) 把已存储的数据集读为活动数据集，因此 `run`、窗口和 MCP 服务器可以访问相同的数据库："
 
 msgid ""
 "```\n"
@@ -4271,9 +4271,13 @@ msgid ""
 "GET DATA /TYPE=OPENSTATSPEC /DATABASE=POSTGRES 'postgres://analyst@db.example.org/study' /DATASET=survey_basic.\n"
 "```"
 msgstr ""
+"```\n"
+"GET DATA /TYPE=OPENSTATSPEC /DATABASE=SQLITE 'study.db' /DATASET=survey_basic.\n"
+"GET DATA /TYPE=OPENSTATSPEC /DATABASE=POSTGRES 'postgres://analyst@db.example.org/study' /DATASET=survey_basic.\n"
+"```"
 
 msgid "It reads like `db import`: `/ALLOWLOSS=YES` stands for `--allow-loss`, and the read is logged in the catalog's operation table, except on Dolt. On Dolt a table shows the branch and the HEAD commit that were read, the values `plan --apply` later expects, and a warning says when the working set holds uncommitted changes. Syntax is kept in trails and syntax windows, so a URL with a password in it is refused; set `STATSCRAFT_DB_PASSWORD` in the environment of the program that runs the syntax. The window reads it from its own environment, so start the window where the variable is set. `statscraft check` and the MCP tool `check_syntax` read without logging."
-msgstr ""
+msgstr "它的读取方式与 `db import` 相同：`/ALLOWLOSS=YES` 对应 `--allow-loss`，读取会记录在目录表的操作表中，Dolt 除外。在 Dolt 上，会有一个表显示读取的分支和 HEAD 提交，也就是 `plan --apply` 之后需要的值；工作集中有未提交的更改时，会给出警告。语法会保存在语法记录和语法窗口中，因此其中带密码的 URL 会被拒绝；请在运行语法的程序的环境中设置 `STATSCRAFT_DB_PASSWORD`。窗口从它自己的环境中读取该变量，所以请在设置了该变量的环境中启动窗口。`statscraft check` 和 MCP 工具 `check_syntax` 读取时不做记录。"
 
 msgid "Writing and reading"
 msgstr "写入和读取 {#writing-and-reading}"
@@ -4541,7 +4545,7 @@ msgid "Applying a plan in place"
 msgstr "就地应用计划 {#applying-a-plan-in-place}"
 
 msgid "`plan --name DATASET` with a database option takes the input schema from that dataset. With `--apply` it then applies the plan to the same table in one transaction: direct UPDATEs, `ALTER TABLE ... ADD COLUMN` for new variables, catalog updates and one audit row in `transformation_apply` (plan and source hashes, actor, operation count). Nothing is copied, and on any error nothing changes. `--actor` names who applies the plan (default `$USER`). The MCP tool `apply_plan` does the same for an agent, with `actor` required to apply and a URL with a password refused; see [Editing a dataset in a database](mcp.md#editing-a-dataset-in-a-database)."
-msgstr ""
+msgstr "`plan --name DATASET` 与数据库选项一起使用时，从该数据集获取输入模式。加上 `--apply` 后，它会在一个事务中将计划应用到同一个表：直接执行 UPDATE，为新变量执行 `ALTER TABLE ... ADD COLUMN`，更新目录表，并在 `transformation_apply` 中写入一条审计行（计划哈希和源哈希、执行者、操作数）。不复制任何内容，出现任何错误时也不做任何更改。`--actor` 指定应用计划的人（默认为 `$USER`）。MCP 工具 `apply_plan` 为智能体做同样的事，应用时必须提供 `actor`，带密码的 URL 会被拒绝；参见[编辑数据库中的数据集](mcp.md#editing-a-dataset-in-a-database)。"
 
 msgid "Statscraft is built so that an AI agent with a shell can do the analysis work: everything is syntax, every result is JSON, every error has a line and a column, and a session keeps the data between steps. This page says how an agent should work, and gives a block of instructions you can paste into your agent."
 msgstr "Statscraft 的设计使拥有 shell 的 AI 智能体可以完成分析工作：一切都是语法，每个结果都是 JSON，每个错误都有行号和列号，会话在各步骤之间保留数据。本页说明智能体应如何工作，并提供一段可以粘贴到您的智能体中的指令。"
@@ -4631,10 +4635,10 @@ msgid "Add `--vega-lite` when you want to show a chart: every chart then carries
 msgstr "需要展示图表时添加 `--vega-lite`：这样每个图表都会附带一个 Vega-Lite 规范，数字内嵌其中，可直接用于任何 Vega-Lite 查看器。不要根据自己计算的数字绘制图表。"
 
 msgid "A dataset stored in an OpenStatSpec database is edited in place with `statscraft plan` and a database, or the MCP tool `apply_plan`: preview the plan first, then apply it with `actor` naming who makes the change, then read the dataset back with `statscraft db import` instead of assuming the result. On Dolt, put the edits of one step into one plan, since an apply needs a clean working set and never commits. See [plan](databases.md#transformation-plans-plan) and [Editing a dataset in a database](mcp.md#editing-a-dataset-in-a-database)."
-msgstr ""
+msgstr "存储在 OpenStatSpec 数据库中的数据集可以用 `statscraft plan` 加数据库选项，或用 MCP 工具 `apply_plan` 就地编辑：先预览计划，再用 `actor` 指明谁做出更改并应用计划，然后用 `statscraft db import` 读回数据集，而不是假定结果。在 Dolt 上，请把一步中的所有编辑放进一个计划，因为应用需要干净的工作集，而且从不提交。参见 [plan](databases.md#transformation-plans-plan) 和[编辑数据库中的数据集](mcp.md#editing-a-dataset-in-a-database)。"
 
 msgid "When one step depends on the numbers of another, or a run returns far more than you need, write the steps as one JavaScript function and run it with `statscraft code` (or the MCP tool `run_code`): it calls the same tools, keeps only what you return, and still leaves every run's syntax in the session's trail. See [Code mode](mcp.md#code-mode)."
-msgstr ""
+msgstr "当一步依赖另一步的数值，或一次运行返回的内容远多于您所需时，请把这些步骤写成一个 JavaScript 函数，并用 `statscraft code`（或 MCP 工具 `run_code`）运行它：它调用相同的工具，只保留您返回的内容，并且仍把每次运行的语法留在会话的语法记录（trail）中。参见[代码模式](mcp.md#code-mode)。"
 
 msgid "Working in the open window"
 msgstr "在打开的窗口中工作 {#working-in-the-open-window}"
@@ -4733,7 +4737,7 @@ msgid "What this means in practice: any program running as you can drive the win
 msgstr "这在实际中意味着：任何以您的身份运行的程序都可以驱动窗口，正如它也可以直接运行 `statscraft` 一样。发送到窗口的语法可以做语法能做的一切：读取文件，写入文件（例如用 `SAVE`、`WRITE`、`OUTPUT EXPORT` 或过程的 `OUTFILE`），以及用 `ERASE` 删除文件。会运行操作系统程序的 `HOST` 会被拒绝。同一连接还允许程序读取和更改您语法窗口中的文本、在新窗口中打开 .sps 文件，以及将语法窗口保存到文件；除非请求明确要求，保存不会覆盖另一个已存在的文件。请像对待能在您的 shell 中运行命令的智能体一样，对待能使用 `-s gui` 的智能体。"
 
 msgid "Syntax can also read a dataset from an OpenStatSpec database with `GET DATA /TYPE=OPENSTATSPEC`, a server included. An agent can then read any dataset the database account can read. The password never appears in the syntax, so it never lands in the Agent syntax window or a trail: a URL with one is refused, and Statscraft takes it from the `STATSCRAFT_DB_PASSWORD` environment variable of the window or the server. Give the agent an account that may only read when reading is all it needs."
-msgstr ""
+msgstr "语法也可以用 `GET DATA /TYPE=OPENSTATSPEC` 从 OpenStatSpec 数据库读取数据集，包括服务器上的数据库。这样智能体就能读取数据库账户可读取的任何数据集。密码从不出现在语法中，因此不会进入 Agent 语法窗口或语法记录：带密码的 URL 会被拒绝，Statscraft 从窗口或服务器的 `STATSCRAFT_DB_PASSWORD` 环境变量中获取密码。如果智能体只需要读取，请给它一个只能读取的账户。"
 
 msgid "Statscraft has an MCP server built in: `statscraft mcp`. An AI agent that speaks MCP can then look at your data, look up syntax and run it through Statscraft, without a shell. Your data stay on your computer."
 msgstr "Statscraft 内置了 MCP 服务器：`statscraft mcp`。支持 MCP 的 AI 智能体可以借此查看您的数据、查阅语法，并通过 Statscraft 运行语法，无需 shell。您的数据始终留在您的计算机上。"
@@ -5316,22 +5320,22 @@ msgid "the chart checked and added to the designated output document, as the res
 msgstr "检查图表并把它添加到指定输出文档，返回内容与一次运行的结果相同；文本以 `chart added to output document NAME` 开头"
 
 msgid "`run_code`"
-msgstr ""
+msgstr "`run_code`"
 
 msgid "`code`, a JavaScript async arrow function"
-msgstr ""
+msgstr "`code`，一个 JavaScript 异步箭头函数"
 
 msgid "what the function returned, as JSON under `value`, with `ok`, `logs` and `error`; see [Code mode](#code-mode)"
-msgstr ""
+msgstr "函数的返回值，以 JSON 形式放在 `value` 下，另有 `ok`、`logs` 和 `error`；参见[代码模式](#code-mode)"
 
 msgid "`apply_plan`"
-msgstr ""
+msgstr "`apply_plan`"
 
 msgid "`syntax`, `database` (`sqlite`, `postgres`, `mysql` or `dolt`), `location`, `dataset`, optional `apply`, `actor` (required to apply), `expected_branch`, `expected_head`, `profile`"
-msgstr ""
+msgstr "`syntax`、`database`（`sqlite`、`postgres`、`mysql` 或 `dolt`）、`location`、`dataset`，可选的 `apply`、`actor`（应用时必需）、`expected_branch`、`expected_head`、`profile`"
 
 msgid "the JSON of `statscraft plan` with a database and `--name`: the plan, `plan_hash` and `source_hash`, and after an apply `applied`; see [Editing a dataset in a database](#editing-a-dataset-in-a-database)"
-msgstr ""
+msgstr "`statscraft plan` 加数据库选项和 `--name` 时的 JSON：计划、`plan_hash` 和 `source_hash`，应用后还有 `applied`；参见[编辑数据库中的数据集](#editing-a-dataset-in-a-database)"
 
 msgid "`syntax` is the text of one or more commands; `file` is the absolute path of a .sps file. Give one of them."
 msgstr "`syntax` 是一条或多条命令的文本；`file` 是 .sps 文件的绝对路径。两者给出其一。"
@@ -5403,55 +5407,55 @@ msgid "A chart that cannot be drawn, a misspelt field, or a Vega-Lite feature th
 msgstr "无法绘制的图表、拼错的字段，或 Statscraft 不读取的 Vega-Lite 功能，都是需要修正的错误，与语法错误一样：`ok` 为 false，消息会指出问题所在。此时不会添加任何内容。"
 
 msgid "Code mode"
-msgstr ""
+msgstr "代码模式 {#code-mode}"
 
 msgid "`run_code` takes `code`, a JavaScript async arrow function, and runs it in a sandbox inside the server. There every other tool is a function of the object `statscraft`, with the tool's name and its arguments as one object, and returns what the tool returns: `statscraft.describe({ file })`, `statscraft.run_syntax({ session, syntax })`, `statscraft.read_output({})` and so on. An agent uses it when one step depends on the result of another, or when a run gives far more than the agent needs: the script runs the syntax, keeps the numbers it wants and returns only those, all in one call."
-msgstr ""
+msgstr "`run_code` 接受 `code`（一个 JavaScript 异步箭头函数），并在服务器内部的沙箱中运行它。在沙箱中，其他每个工具都是对象 `statscraft` 的一个函数，函数名就是工具名，参数作为一个对象传入，返回工具所返回的内容：`statscraft.describe({ file })`、`statscraft.run_syntax({ session, syntax })`、`statscraft.read_output({})` 等。当一步依赖另一步的结果，或一次运行给出的内容远多于智能体所需时，智能体就使用它：脚本运行语法，只保留需要的数值并只返回这些，全部在一次调用中完成。"
 
 msgid "Each function returns the tool's structured result, the same JSON the tool gives, or its text for `list_commands` and `command_help`. A run with `ok` false comes back as it is; a tool error (a bad argument, a missing file) is thrown as an `Error` with the tool's message, which the script can catch."
-msgstr ""
+msgstr "每个函数返回工具的结构化结果，即工具给出的相同 JSON；`list_commands` 和 `command_help` 则返回其文本。`ok` 为 false 的运行按原样返回；工具错误（错误的参数、缺失的文件）会作为带有工具消息的 `Error` 抛出，脚本可以捕获它。"
 
 msgid "A table in `run_syntax`'s result has `title`, `columns` (names, the first `row_headers` of them for the row labels) and `rows`, each an array in the order of `columns`: text for a label, a raw number, `null` for an empty cell. The chi-square table of a CROSSTABS, for one, has the columns `[\"Statistic\", \"Value\", \"df\", \"Asymptotic Sig. (2-tailed)\"]` and a first row like `[\"Pearson Chi-Square\", 39.48, 16, 0.00093]`, so `rows[0][3]` is the Pearson significance."
-msgstr ""
+msgstr "`run_syntax` 结果中的表格有 `title`、`columns`（列名，其中前 `row_headers` 个用于行标签）和 `rows`，每一行都是按 `columns` 顺序排列的数组：标签为文本，数值为原始数字，空单元格为 `null`。例如，CROSSTABS 的卡方表的列为 `[\"Statistic\", \"Value\", \"df\", \"Asymptotic Sig. (2-tailed)\"]`，第一行类似 `[\"Pearson Chi-Square\", 39.48, 16, 0.00093]`，因此 `rows[0][3]` 就是 Pearson 显著性。"
 
 msgid "The reply has `ok`, `value` (what the function returned, as JSON), `logs` (the lines `console.log` wrote) and `error` (its `message`, and `line` and `column` in `code` where they are known). When the script throws or reaches a limit, `ok` is false."
-msgstr ""
+msgstr "回复包含 `ok`、`value`（函数的返回值，为 JSON）、`logs`（`console.log` 写出的各行）和 `error`（其 `message`，以及已知时在 `code` 中的 `line` 和 `column`）。脚本抛出异常或达到限制时，`ok` 为 false。"
 
 msgid "Data still change only through syntax: every `run_syntax` the script makes is kept in the trail as a direct call is ([Every step leaves syntax](#every-step-leaves-syntax)). The script itself is not kept."
-msgstr ""
+msgstr "数据仍然只通过语法更改：脚本发起的每次 `run_syntax` 都像直接调用一样保存在语法记录中（[每一步都留下语法](#every-step-leaves-syntax)）。脚本本身不会被保存。"
 
 msgid "The sandbox has no files, network, modules, timers, environment or processes. The script reaches only the `statscraft` object, so it can do what the tools can do and nothing more. `run_code` is not in the object: a script cannot start another script."
-msgstr ""
+msgstr "沙箱中没有文件、网络、模块、定时器、环境变量或进程。脚本只能访问 `statscraft` 对象，因此它能做工具能做的事，仅此而已。`run_code` 不在该对象中：一个脚本不能启动另一个脚本。"
 
 msgid "Limits, each ending the script with an error that names it: 60 seconds of the script's own time (time inside tool calls does not count, so a long analysis is not cut short), 512 MB of memory and a 1 MB stack."
-msgstr ""
+msgstr "限制如下，超出任何一项都会以指明该限制的错误结束脚本：脚本自身运行时间 60 秒（工具调用内的时间不计入，因此较长的分析不会被中断）、512 MB 内存和 1 MB 栈。"
 
 msgid "[statscraft code](command-line.md#code) runs the same scripts from the command line."
-msgstr ""
+msgstr "[statscraft code](command-line.md#code) 从命令行运行相同的脚本。"
 
 msgid "An example. A staff survey has questions q1 to q12 and a department variable `dept`. Which questions did more than 5% of the staff skip, and does skipping depend on the department?"
-msgstr ""
+msgstr "一个例子。一项员工调查有问题 q1 到 q12 和部门变量 `dept`。哪些问题有超过 5% 的员工跳过未答，跳过是否与部门有关？"
 
 msgid "'staff'"
-msgstr ""
+msgstr "'staff'"
 
 msgid "\"GET FILE='/home/anna/data/staff_survey.sav'.\\n\""
-msgstr ""
+msgstr "\"GET FILE='/home/anna/data/staff_survey.sav'.\\n\""
 
 msgid "/^q\\d+$/"
-msgstr ""
+msgstr "/^q\\d+$/"
 
 msgid "`COMPUTE skip = MISSING("
-msgstr ""
+msgstr "`COMPUTE skip = MISSING("
 
 msgid ").\\nCROSSTABS /TABLES=skip BY dept /STATISTICS=CHISQ.\\n`"
-msgstr ""
+msgstr ").\\nCROSSTABS /TABLES=skip BY dept /STATISTICS=CHISQ.\\n`"
 
 msgid "'Chi-Square Tests'"
-msgstr ""
+msgstr "'Chi-Square Tests'"
 
 msgid "The reply carries a few names and numbers instead of every table, and the session's trail holds each COMPUTE and CROSSTABS the script ran."
-msgstr ""
+msgstr "回复只带回少数名称和数值，而不是每个表格，会话的语法记录保存了脚本运行的每个 COMPUTE 和 CROSSTABS。"
 
 msgid "Tables with a plugin"
 msgstr "使用插件的表格 {#tables-with-a-plugin}"
@@ -5520,28 +5524,28 @@ msgid "`read_output` shows the agent what the person sees in an output window: t
 msgstr "`read_output` 让智能体看到用户在输出窗口中看到的内容：指定输出窗口，或输出文档 `document`。其结构化内容是 `statscraft output --json` 的 JSON；其文本是一行摘要加上表格，与 `run_syntax` 给出的形式相同，隐藏或选中的表格都有相应标记。"
 
 msgid "Editing a dataset in a database"
-msgstr ""
+msgstr "编辑数据库中的数据集 {#editing-a-dataset-in-a-database}"
 
 msgid "`apply_plan` edits a dataset stored in an [OpenStatSpec database](databases.md) in place, as `statscraft plan --apply` does: the same dataset and the same table, with no copy."
-msgstr ""
+msgstr "`apply_plan` 就地编辑存储在 [OpenStatSpec 数据库](databases.md)中的数据集，与 `statscraft plan --apply` 相同：同一个数据集、同一个表，不复制。"
 
 msgid "`syntax` takes only the bounded subset of [`plan`](databases.md#transformation-plans-plan): RECODE, VARIABLE LABELS, VALUE LABELS, ADD VALUE LABELS, FORMATS, VARIABLE LEVEL, simple COMPUTE and IF, and EXECUTE. `profile` picks `0.1`, `0.2` or `0.3` (the default)."
-msgstr ""
+msgstr "`syntax` 只接受 [`plan`](databases.md#transformation-plans-plan) 的有限子集：RECODE、VARIABLE LABELS、VALUE LABELS、ADD VALUE LABELS、FORMATS、VARIABLE LEVEL、简单的 COMPUTE 和 IF，以及 EXECUTE。`profile` 选择 `0.1`、`0.2` 或 `0.3`（默认）。"
 
 msgid "`location` is the absolute path of a SQLite file, or the URL of a PostgreSQL, MySQL or Dolt database. A URL with a password is refused; the server takes the password from `STATSCRAFT_DB_PASSWORD` in its own environment."
-msgstr ""
+msgstr "`location` 是 SQLite 文件的绝对路径，或 PostgreSQL、MySQL 或 Dolt 数据库的 URL。带密码的 URL 会被拒绝；服务器从它自己环境中的 `STATSCRAFT_DB_PASSWORD` 获取密码。"
 
 msgid "Without `apply`, or with `apply` false, the tool only previews: it reads the dataset's dictionary, lowers the syntax to a plan and writes nothing. With `apply` true it applies the plan in one transaction with one audit row naming `actor`, which an apply requires so that every audit row names who made the change."
-msgstr ""
+msgstr "不加 `apply`，或 `apply` 为 false 时，该工具只做预览：它读取数据集的数据字典，把语法转换为计划，不写入任何内容。`apply` 为 true 时，它在一个事务中应用计划，并写入一条指明 `actor` 的审计行；应用必须提供 `actor`，这样每条审计行都会指明更改者。"
 
 msgid "On Dolt, an apply needs `expected_branch` and `expected_head`: the database must be on that branch at that commit, with a clean working set. The tool never commits, branches or resets; the reply has `\"committed\": false` and the commit is yours. Put all edits of one step into one plan."
-msgstr ""
+msgstr "在 Dolt 上，应用需要 `expected_branch` 和 `expected_head`：数据库必须位于该分支的该提交上，且工作集干净。该工具从不提交、创建分支或重置；回复中有 `\"committed\": false`，提交由您完成。请把一步中的所有编辑放进一个计划。"
 
 msgid "Errors carry a stable `code` under `error`. A call the tool refuses before connecting, such as an apply without `actor` or a URL with a password, has the code `usage`. When the syntax is at fault they also carry `line` and `column`, and come as a normal result for the agent to fix; others, such as an unknown dataset or a database that cannot be reached, are tool errors."
-msgstr ""
+msgstr "错误在 `error` 下带有稳定的 `code`。工具在连接之前就拒绝的调用，例如不带 `actor` 的应用或带密码的 URL，其代码为 `usage`。问题出在语法时，错误还带有 `line` 和 `column`，并作为正常结果返回，供智能体修正；其他错误，例如未知的数据集或无法连接的数据库，属于工具错误。"
 
 msgid "Preview first, then apply. After an apply, read the dataset back from the database, for example with `GET DATA /TYPE=OPENSTATSPEC` in `run_syntax`, instead of assuming what the edit did."
-msgstr ""
+msgstr "先预览，再应用。应用之后，请从数据库读回数据集，例如在 `run_syntax` 中使用 `GET DATA /TYPE=OPENSTATSPEC`，而不是假定编辑的效果。"
 
 msgid "Sessions and the window"
 msgstr "会话与窗口 {#sessions-and-the-window}"
@@ -5565,10 +5569,10 @@ msgid "The server can do what the command line can do, and nothing more. Syntax 
 msgstr "服务器能做命令行能做的事，仅此而已。语法可以读取、写入和删除文件。许多命令会写入文件：`SAVE`、`XSAVE`、`SAVE TRANSLATE`、`EXPORT`、带 `OUTFILE` 的 `WRITE` 和 `PRINT`、`AGGREGATE OUTFILE`、`OUTPUT SAVE`、`OUTPUT EXPORT`、`OMS`，以及许多过程的 `OUTFILE` 和 `MATRIX=OUT` 子命令；`xlsx` 参数也会写入文件。`ERASE` 删除文件，`PERMISSIONS` 将文件设为只读或可写。会运行操作系统程序的 `HOST` 会被拒绝。`check_syntax` 不写入也不删除任何内容。除了语法和 `xlsx` 参数指定的文件之外，服务器只写入它的会话文件夹（见上文）、`GET DATA` 在 OpenStatSpec 数据库中记录的读取，以及 `apply_plan` 在那里应用的编辑。"
 
 msgid "The tools tell the agent app which of them only read (`describe`, `list_commands`, `command_help`, `check_syntax`, `window_status`, `list_syntax_windows`, `read_syntax`, `read_output`), which change only the window's syntax windows (`edit_syntax`, `new_syntax_window`, `open_syntax_file`) or add to its output (`add_chart`, which writes no file), that `close_syntax` can lose unsaved syntax and `undo` and `redo` change the data, that `run_syntax`, `save_syntax` and `export_output` can change files, that `apply_plan` can change a dataset in a database, and that `run_code` can do whatever the other tools can. Agent apps ask you before a tool runs, unless you allowed it; allow `run_syntax` only for agents you trust with your files."
-msgstr ""
+msgstr "这些工具会告诉智能体应用：哪些只读取（`describe`、`list_commands`、`command_help`、`check_syntax`、`window_status`、`list_syntax_windows`、`read_syntax`、`read_output`），哪些只更改窗口的语法窗口（`edit_syntax`、`new_syntax_window`、`open_syntax_file`）或向其输出添加内容（`add_chart`，不写入文件），`close_syntax` 可能丢失未保存的语法，`undo` 和 `redo` 会更改数据，`run_syntax`、`save_syntax` 和 `export_output` 可能更改文件，`apply_plan` 可能更改数据库中的数据集，而 `run_code` 可以做其他工具能做的任何事。除非您已允许，智能体应用会在工具运行前询问您；只对您放心让其处理文件的智能体允许 `run_syntax`。"
 
 msgid "`GET DATA /TYPE=OPENSTATSPEC` reads a dataset from an OpenStatSpec database, which may be a server on the network. The syntax never holds the password: a URL with one is refused, and the server or the window takes it from `STATSCRAFT_DB_PASSWORD` in its own environment. The read is logged in the database's catalog, except on Dolt and in `check_syntax`, which write nothing there. `apply_plan` reaches a database in the same way, with the password from the same variable."
-msgstr ""
+msgstr "`GET DATA /TYPE=OPENSTATSPEC` 从 OpenStatSpec 数据库读取数据集，该数据库可以是网络上的服务器。语法中从不包含密码：带密码的 URL 会被拒绝，服务器或窗口从它自己环境中的 `STATSCRAFT_DB_PASSWORD` 获取密码。读取会记录在数据库的目录表中，Dolt 和 `check_syntax` 除外，它们不在那里写入任何内容。`apply_plan` 以同样的方式访问数据库，密码也来自同一个变量。"
 
 msgid "The server talks only to the app that started it, over standard input and output. It opens no network port. Calls to the window use the window's local connection, described in [AI agents](ai-agents.md#safety-of-the-live-session)."
 msgstr "服务器只与启动它的应用通信，通过标准输入和输出进行。它不打开任何网络端口。对窗口的调用使用窗口的本地连接，详见 [AI 智能体](ai-agents.md#safety-of-the-live-session)。"
@@ -5823,4 +5827,4 @@ msgid "What this means in practice: any program running as you can drive the win
 msgstr "这在实际中意味着：任何以您的身份运行的程序都可以驱动窗口，正如它也可以直接运行 `statscraft` 一样。发送到窗口的语法可以做语法能做的一切：读取文件，以及用 `SAVE` 或 `AGGREGATE OUTFILE` 写入文件。同一连接还允许程序读取和更改您语法窗口中的文本、在新窗口中打开 .sps 文件，以及将语法窗口保存到文件；除非请求明确要求，保存不会覆盖另一个已存在的文件。请像对待能在您的 shell 中运行命令的智能体一样，对待能使用 `-s gui` 的智能体。"
 
 msgid "The server can do what the command line can do, and nothing more. Syntax can read files, and it can write them with `SAVE`, `AGGREGATE OUTFILE`, `OUTPUT EXPORT` or the `xlsx` argument. `check_syntax` writes nothing; nothing is written without one of those, apart from the read that `GET DATA` records in an OpenStatSpec database and the edits `apply_plan` applies there (below)."
-msgstr ""
+msgstr "服务器能做的就是命令行能做的，仅此而已。语法可以读取文件，也可以用 `SAVE`、`AGGREGATE OUTFILE`、`OUTPUT EXPORT` 或 `xlsx` 参数写入文件。`check_syntax` 不写入任何内容；没有上述方式之一，就不会写入任何内容，`GET DATA` 在 OpenStatSpec 数据库中记录的读取和 `apply_plan` 在那里应用的编辑（见下文）除外。"
