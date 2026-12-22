@@ -43,4 +43,4 @@ The **Docs** workflow builds the site and publishes it to GitHub Pages. It runs 
 
 ## Licenses
 
-The fonts in `assets/fonts` are Schibsted Grotesk and JetBrains Mono under the SIL Open Font License; the license texts are next to them. The documentation text is from the main repository, MIT.
+The fonts in `assets/fonts` are Schibsted Grotesk and JetBrains Mono under the SIL Open Font License. Their license texts are next to them. The documentation follows the license of the Statscraft release it describes. Starting with 0.69.0, that license is [MITNC-1.0](https://github.com/statscrafthq/statscraft/blob/v0.69.0/LICENSE).

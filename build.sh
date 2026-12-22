@@ -42,6 +42,7 @@ awk '/^## Unreleased$/ { held = 1; next }
 for f in "$src"/*.md; do
   sed -i -E 's/"code":"unsupported_[a-z]+_command",//g' "$f"
   sed -i -e 's#](docs/#](#g' -e 's#](CHANGELOG\.md#](changelog.md#g' -e 's#commands/README\.md#commands/index.md#g' "$f"
+  sed -i "s|](LICENSE)|](https://github.com/$repo/blob/$tag/LICENSE)|g" "$f"
 done
 
 # Command reference: the pages the repo generates from the command table, one per command, with
