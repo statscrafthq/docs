@@ -89,11 +89,11 @@ msgstr "**Debian 和 Ubuntu：** `sudo apt install ./statscraft_X_amd64.deb`"
 msgid "**Other Linux:** unpack the `.tar.gz` into `~/.local` ([the steps](install.md#other-linux))."
 msgstr "**其他 Linux：** 将 `.tar.gz` 解压到 `~/.local`（[具体步骤](install.md#other-linux)）。"
 
-msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.73.1/CONTRIBUTING.md#build-from-source)."
-msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.73.1/CONTRIBUTING.md#build-from-source)。"
+msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.73.2/CONTRIBUTING.md#build-from-source)."
+msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.73.2/CONTRIBUTING.md#build-from-source)。"
 
-msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.1/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
-msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.1/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
+msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.2/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
+msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.2/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
 
 msgid "Why use it with an AI agent"
 msgstr "为什么与 AI 智能体一起使用 {#why-use-it-with-an-ai-agent}"
@@ -140,8 +140,8 @@ msgstr "[命令页面](commands/index.md)列出了全部命令。"
 msgid "Statscraft is an independent project. It is not affiliated with or endorsed by the makers of other statistics software or the ArtCraft suite. Product names are trademarks of their owners."
 msgstr "Statscraft 是一个独立项目，与其他统计软件的开发商及 ArtCraft 套件均无关联，也未获得其认可。产品名称是其各自所有者的商标。"
 
-msgid "Status: early development. The [MITNC-1.0 license](https://github.com/statscrafthq/statscraft/blob/v0.73.1/LICENSE) grants MIT-style permissions but excludes Anthropic and the other parties listed in Section 2."
-msgstr "Statscraft 处于早期开发阶段。[MITNC-1.0 许可证](https://github.com/statscrafthq/statscraft/blob/v0.73.1/LICENSE) 授予与 MIT 许可证类似的权限，但不向 Anthropic 和第 2 条列出的其他主体授权。"
+msgid "Status: early development. The [MITNC-1.0 license](https://github.com/statscrafthq/statscraft/blob/v0.73.2/LICENSE) grants MIT-style permissions but excludes Anthropic and the other parties listed in Section 2."
+msgstr "Statscraft 处于早期开发阶段。[MITNC-1.0 许可证](https://github.com/statscrafthq/statscraft/blob/v0.73.2/LICENSE) 授予与 MIT 许可证类似的权限，但不向 Anthropic 和第 2 条列出的其他主体授权。"
 
 msgid "This page takes you from installing Statscraft to an Excel workbook with a custom table. You work in the window, with a sample file you download below. At the end you see the same work on the command line."
 msgstr "本页带您从安装 Statscraft 开始，直到得到一个含自定义表格的 Excel 工作簿。您在窗口中操作，使用下面下载的示例文件。最后，您会看到在命令行上完成同样的工作。"
@@ -149,8 +149,8 @@ msgstr "本页带您从安装 Statscraft 开始，直到得到一个含自定义
 msgid "Download the package for your system from the [download page](https://statscraft.org/download.html). Each package holds both programs: the window and the `statscraft` command line."
 msgstr "从[下载页面](https://statscraft.org/download.html)下载适合您系统的安装包。每个安装包都包含两个程序：窗口程序和 `statscraft` 命令行。"
 
-msgid "**Windows.** Run `statscraft-X-windows-x86_64-setup.exe` (`X` is the version). It installs for your user only, without administrator rights, and adds Statscraft to the Start menu. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**."
-msgstr "**Windows。** 运行 `statscraft-X-windows-x86_64-setup.exe`（`X` 为版本号）。它只为您的用户安装，无需管理员权限，并把 Statscraft 添加到“开始”菜单。如果 Windows 提示发布者未知，请选择 **More info**，然后选择 **Run anyway**。"
+msgid "**Windows.** [Check the digital signature](install.md#windows) before running `statscraft-X-windows-x86_64-setup.exe` (`X` is the version). If Windows cannot verify the publisher, cancel and download the installer again from the [official download page](https://statscraft.org/download.html). It installs for your user only, without administrator rights, and adds Statscraft to the Start menu."
+msgstr "**Windows。** 运行 `statscraft-X-windows-x86_64-setup.exe`（`X` 为版本号）前，请先[验证数字签名](install.md#windows)。如果 Windows 无法验证发布者，请取消安装，再从[官方下载页面](https://statscraft.org/download.html)重新下载安装程序。Statscraft 仅为当前用户安装，无需管理员权限，安装后会出现在“开始”菜单中。"
 
 msgid "**macOS.** Double-click `statscraft-X-macos-universal.tar.gz` to unpack it, and drag `Statscraft.app` to **Applications**. The first time you open it, macOS says it cannot verify the app: click **Done**, then open **System Settings > Privacy & Security** and click **Open Anyway** next to the message about Statscraft."
 msgstr "**macOS。** 双击 `statscraft-X-macos-universal.tar.gz` 将其解压，然后把 `Statscraft.app` 拖到 **Applications**。第一次打开时，macOS 会提示无法验证该应用：点击 **Done**，然后打开 **System Settings > Privacy & Security**，在关于 Statscraft 的提示旁点击 **Open Anyway**。"
@@ -500,6 +500,9 @@ msgstr "下载页面还说明了如何用已发布的校验和核对文件。供
 msgid "Windows"
 msgstr "Windows"
 
+msgid "In File Explorer, right-click the installer and choose **Properties > Digital Signatures**. Select the signature from **Kood kolm OÜ** and click **Details**. Run the installer only if Windows confirms that this signature is valid. If you cannot verify it, download the installer again from the [official download page](https://statscraft.org/download.html) and check the new copy."
+msgstr "在文件资源管理器中，右键单击安装程序，选择 **Properties > Digital Signatures**。选中 **Kood kolm OÜ** 的签名，点击 **Details**。只有在 Windows 确认该签名有效后，您才能运行安装程序。如果无法验证签名，请从[官方下载页面](https://statscraft.org/download.html)重新下载安装程序，并验证新下载文件的签名。"
+
 msgid "Run `statscraft-X-windows-x86_64-setup.exe`. It installs for your user only and needs no administrator rights."
 msgstr "运行 `statscraft-X-windows-x86_64-setup.exe`。它只为当前用户安装，不需要管理员权限。"
 
@@ -511,9 +514,6 @@ msgstr "安装后打开的任何终端中都可以使用 `statscraft`。"
 
 msgid ".sav and .zsav files open in the window, and .sps files in its syntax editor. Where another program already opens one of these types, it stays the default, and Statscraft is offered under **Open with**."
 msgstr ".sav 和 .zsav 文件在窗口中打开，.sps 文件在其语法编辑器中打开。如果已有其他程序打开这些类型的文件，它仍是默认程序，Statscraft 会出现在 **Open with** 中供选择。"
-
-msgid "If Windows warns that the installer comes from an unknown publisher, choose **More info**, then **Run anyway**."
-msgstr "如果 Windows 提示安装程序来自未知发布者，请选择 **More info**，然后选择 **Run anyway**。"
 
 msgid "To uninstall, open **Settings > Apps > Installed apps**, find Statscraft and choose **Uninstall**."
 msgstr "要卸载，请打开 **Settings > Apps > Installed apps**，找到 Statscraft 并选择 **Uninstall**。"
