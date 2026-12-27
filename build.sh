@@ -30,6 +30,7 @@ cp -R "$dl/source/docs/." "$src/"
 # The sample folder's README and CONTRIBUTING.md are no pages of the site, so the start page links to them on GitHub.
 awk '/^## Documentation/ { exit } { print }' "$dl/source/README.md" |
   sed -e 's/It is an alternative to [^:]*: it reads/It reads/' -e '/](README\.[a-zA-Z-]*\.md)/d' \
+    -e 's#src="docs/images/#src="images/#g' -e 's#srcset="docs/images/#srcset="images/#g' \
     -e "s#](docs/sample/README\.md)#](https://github.com/$repo/tree/$tag/docs/sample)#" \
     -e "s|](CONTRIBUTING\.md|](https://github.com/$repo/blob/$tag/CONTRIBUTING.md|g" > "$src/index.md"
 # The changelog without an empty "Unreleased" heading.
