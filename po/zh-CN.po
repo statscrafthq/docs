@@ -62,8 +62,8 @@ msgstr "命令行帮助"
 msgid "Changelog"
 msgstr "更新日志"
 
-msgid "Statscraft is a free, open-source statistics package for the social sciences, built AI-native from the first line. It reads .sav files and runs your existing syntax, on Windows, macOS and Linux. Two programs written in Rust share one engine: the command line `statscraft` and the desktop window `statscraft-gui`."
-msgstr "Statscraft 是一款面向社会科学的免费开源统计软件，从第一行代码起就为 AI 智能体而设计。它读取 .sav 文件，运行您现有的语法，支持 Windows、macOS 和 Linux。两个用 Rust 编写的程序共用一个引擎：命令行程序 `statscraft` 和桌面窗口程序 `statscraft-gui`。"
+msgid "Statscraft is a free, source-available statistics package for the social sciences, built AI-native from the first line. It reads .sav files and runs your existing syntax, on Windows, macOS and Linux. Two programs written in Rust share one engine: the command line `statscraft` and the desktop window `statscraft-gui`."
+msgstr "Statscraft 是一款面向社会科学的免费统计软件，源代码公开，从第一行代码起就为 AI 智能体而设计。它可以读取 .sav 文件，在 Windows、macOS 和 Linux 上运行您现有的语法。用 Rust 编写的命令行程序 `statscraft` 和桌面窗口程序 `statscraft-gui` 共用一个引擎。"
 
 msgid "[Download](https://statscraft.org/download.html) · [Documentation](https://docs.statscraft.org) · [Website](https://statscraft.org)"
 msgstr "[下载](https://statscraft.org/download.html) · [文档](https://docs.statscraft.org) · [网站](https://statscraft.org)"
@@ -89,11 +89,11 @@ msgstr "**Debian 和 Ubuntu：** `sudo apt install ./statscraft_X_amd64.deb`"
 msgid "**Other Linux:** unpack the `.tar.gz` into `~/.local` ([the steps](install.md#other-linux))."
 msgstr "**其他 Linux：** 将 `.tar.gz` 解压到 `~/.local`（[具体步骤](install.md#other-linux)）。"
 
-msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.62.0/CONTRIBUTING.md#build-from-source)."
-msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.62.0/CONTRIBUTING.md#build-from-source)。"
+msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.73.0/CONTRIBUTING.md#build-from-source)."
+msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.73.0/CONTRIBUTING.md#build-from-source)。"
 
-msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.62.0/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
-msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.62.0/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
+msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.0/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
+msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.0/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
 
 msgid "Why use it with an AI agent"
 msgstr "为什么与 AI 智能体一起使用 {#why-use-it-with-an-ai-agent}"
@@ -140,8 +140,8 @@ msgstr "[命令页面](commands/index.md)列出了全部命令。"
 msgid "Statscraft is an independent project. It is not affiliated with or endorsed by the makers of other statistics software or the ArtCraft suite. Product names are trademarks of their owners."
 msgstr "Statscraft 是一个独立项目，与其他统计软件的开发商及 ArtCraft 套件均无关联，也未获得其认可。产品名称是其各自所有者的商标。"
 
-msgid "Status: early development. Licensed under MIT."
-msgstr "状态：早期开发阶段。采用 MIT 许可证。"
+msgid "Status: early development. The [MITNC-1.0 license](https://github.com/statscrafthq/statscraft/blob/v0.73.0/LICENSE) grants MIT-style permissions but excludes Anthropic and the other parties listed in Section 2."
+msgstr "Statscraft 处于早期开发阶段。[MITNC-1.0 许可证](https://github.com/statscrafthq/statscraft/blob/v0.73.0/LICENSE) 授予与 MIT 许可证类似的权限，但不向 Anthropic 和第 2 条列出的其他主体授权。"
 
 msgid "This page takes you from installing Statscraft to an Excel workbook with a custom table. You work in the window, with a sample file you download below. At the end you see the same work on the command line."
 msgstr "本页带您从安装 Statscraft 开始，直到得到一个含自定义表格的 Excel 工作簿。您在窗口中操作，使用下面下载的示例文件。最后，您会看到在命令行上完成同样的工作。"
@@ -983,8 +983,8 @@ msgstr "用 DEFINE 定义的宏，无论定义在编辑器文本中还是会话�
 msgid "**Run all** runs the whole text. **Run selection** (Ctrl+Enter) runs the commands on the selected lines. On a line with no command (such as the empty line under a command just typed) it runs the command above."
 msgstr "**Run all** 运行全部文本。**Run selection**（Ctrl+Enter）运行所选行上的命令。在没有命令的行上（例如刚输入的命令下面的空行），它运行上方的命令。"
 
-msgid "An error shows at its line and column."
-msgstr "错误会显示在其所在的行和列。"
+msgid "An error shows at its line and column. If execution stops, the output window keeps the completed tables and charts, and the data and settings return to their state before the run."
+msgstr "窗口会标出错误所在的行和列。如果执行中止，输出窗口会保留已生成的表格和图表，数据和设置则恢复到运行前的状态。"
 
 msgid "Long lines wrap at the window edge. Edit > Settings > Editor > Wrap long lines turns that off."
 msgstr "长行会在窗口边缘换行。Edit > Settings > Editor > Wrap long lines 可以关闭此功能。"
@@ -2423,8 +2423,8 @@ msgstr "Help"
 msgid "**Documentation** opens this documentation online."
 msgstr "**Documentation** 在线打开本文档。"
 
-msgid "**About Statscraft** shows the version, the license (MIT), links to the source code and the documentation, and the licenses of the color themes and fonts."
-msgstr "**About Statscraft** 显示版本、许可证（MIT）、源代码和文档的链接，以及颜色主题和字体的许可证。"
+msgid "**About Statscraft** shows the version, the license (MITNC-1.0), links to the source code and the documentation, and the licenses of the color themes and fonts."
+msgstr "**About Statscraft** 显示版本、许可证（MITNC-1.0）、源代码和文档的链接，以及颜色主题和字体的许可证。"
 
 msgid "**Check for updates**: see [Updates](#updates)."
 msgstr "**Check for updates**：参见[更新](#updates)。"
@@ -2853,8 +2853,8 @@ msgstr ""
 "echo \"DESCRIPTIVES VARIABLES=age spend.\" | statscraft run -s demo -\n"
 "```"
 
-msgid "For the session and the workbook a run is all or nothing. When any command fails, nothing is saved: not the session, not the workbook. Files that earlier commands wrote or deleted (`SAVE`, `WRITE`, `ERASE` and the like) stay written or deleted."
-msgstr "对于会话和工作簿，一次运行要么全部成功，要么全部不生效。任何命令失败时都不保存任何内容：会话不保存，工作簿也不保存。之前的命令写入或删除的文件（`SAVE`、`WRITE`、`ERASE` 等）保持已写入或已删除的状态。"
+msgid "The whole selection is parsed before execution. If execution stops, the completed tables and charts are returned with the original error. The session data and settings roll back. Files already written or deleted by the syntax stay written or deleted."
+msgstr "执行前，程序会先解析全部选中的语法。如果执行中止，程序会连同原始错误一起返回已生成的表格和图表。会话数据和设置会恢复到运行前的状态。语法已写入或删除的文件不会恢复。"
 
 msgid "check"
 msgstr "check"
@@ -3023,8 +3023,8 @@ msgstr ""
 msgid "Every table and chart of the run goes into the workbook, one sheet per table, named after its title. `--xlsx-one-sheet` puts them all on one sheet `Tables`, one below the other. `--xlsx-no-titles` leaves out the title row above each table and chart, for example to stack custom tables on one sheet. The workbook looks as the window's export makes it: see [Exporting all output](window.md#exporting-all-output). The text output on the terminal is the same as without `--xlsx`."
 msgstr "本次运行的每个表格和图表都写入工作簿，每个表格一个工作表，以其标题命名。`--xlsx-one-sheet` 将它们全部放在一个名为 `Tables` 的工作表上，上下排列。`--xlsx-no-titles` 省略每个表格和图表上方的标题行，例如用于在一个工作表上堆叠自定义表格。工作簿的样式与窗口导出的相同：参见[导出全部输出](window.md#exporting-all-output)。终端上的文本输出与不加 `--xlsx` 时相同。"
 
-msgid "A workbook that cannot be written fails the run, and the session is then not saved."
-msgstr "无法写入的工作簿会使运行失败，此时会话不会保存。"
+msgid "A workbook that cannot be written fails the run, and the session is then not saved. When execution stops with an error, the workbook includes the completed output and a separate `Run stopped` sheet. The completed workbook is published only if its requested path is free. If publication fails, the export error follows the original error."
+msgstr "如果无法写入工作簿，运行就会失败，会话也不会保存。如果执行因出错而中止，工作簿会包含已生成的输出，并另附一张 `Run stopped` 工作表。只有当指定路径未被占用时，程序才会把生成的工作簿保存到该路径。如果这一步失败，导出错误会列在原始错误之后。"
 
 msgid "To collect the tables of several runs in one workbook, end the last run with OUTPUT EXPORT, which writes the whole output document of the session: `OUTPUT EXPORT /XLSX DOCUMENTFILE='all.xlsx'.` OUTPUT EXPORT also writes Word documents (/DOC), presentations (/PPT), web pages (/HTML) and picture files of the charts (see [Chart pictures](#chart-pictures))."
 msgstr "要将多次运行的表格收集到一个工作簿中，请在最后一次运行末尾使用 OUTPUT EXPORT，它会写入会话的整个输出文档：`OUTPUT EXPORT /XLSX DOCUMENTFILE='all.xlsx'.` OUTPUT EXPORT 还能写入 Word 文档（/DOC）、演示文稿（/PPT）、网页（/HTML）以及图表的图片文件（参见[图表图片](#chart-pictures)）。"
@@ -3652,6 +3652,12 @@ msgstr "`second_axis`"
 msgid "a bar chart's second value axis on the right (`title`, `format`, `maximum`) for its last series, which is drawn as a line over the bars, such as the cumulative percentage of a GRAPH PARETO chart"
 msgstr "条形图右侧的第二个数值坐标轴（`title`、`format`、`maximum`），用于其最后一个系列，该系列绘制为条形上方的一条线，例如 GRAPH PARETO 图表的累积百分比"
 
+msgid "`value_lines`"
+msgstr "`value_lines`"
+
+msgid "bar, line and area charts: reference lines across the plot, each a `value` on the value axis (in percent on a 100% stacked chart) and an optional `label` written at its end; the data table gets a column for each, and the office chart draws each as a dashed line, or uses a picture for horizontal charts, single categories, secondary axes and 100% stacks"
+msgstr "条形图、折线图和面积图中横贯绘图区的参考线。每条线的 `value` 指定它在数值轴上的位置（在百分比堆积图中以百分比表示），可选的 `label` 显示在线的末端。数据表为每条线增加一列。办公文档中的图表用虚线绘制参考线。对于横向图表、只有一个类别的图表、使用次坐标轴的图表和百分比堆积图，程序会改用图片。"
+
 msgid "`plot`"
 msgstr "`plot`"
 
@@ -3667,8 +3673,8 @@ msgstr "`boxes`：`boxes`，每个带有 `label`、`group`（箱体分组时所�
 msgid "`stem_leaf`: `stem_width`, `each_leaf` (cases per leaf), `lines` (each a `frequency`, the `stem` as shown and the `leaves` as digits) and `low_extremes`, `high_extremes` (a `frequency` and the `bound`)."
 msgstr "`stem_leaf`：`stem_width`、`each_leaf`（每片叶的个案数）、`lines`（每行包含 `frequency`、显示的 `stem` 以及以数字表示的 `leaves`），以及 `low_extremes`、`high_extremes`（`frequency` 和 `bound`）。"
 
-msgid "`points`: `groups`, each a `name` and `points` (`x`, `y`, an optional `z` and `label`); `lines`, straight reference lines `y = intercept + slope x`; and `z_axis` when the points have depth. Q-Q, P-P, spread-versus-level, scatter, partial regression and loading plots use it."
-msgstr "`points`：`groups`，每个带有 `name` 和 `points`（`x`、`y`，可选的 `z` 和 `label`）；`lines`，即直的参考线 `y = intercept + slope x`；点有深度时还有 `z_axis`。Q-Q 图、P-P 图、离散度与水平图、散点图、偏回归图和载荷图使用此形状。"
+msgid "`points`: `groups`, each a `name` and `points` (`x`, `y`, an optional `z` and `label`); `lines`, straight reference lines `y = intercept + slope x` (with an `anchor` pair `[a, b]`, use `y = b + slope (x - a)`. An optional finite `anchor_correction` requires that pair. Add it to the rise first, as in `y = b + (anchor_correction + slope (x - a))`, to retain precision); `paths`, lines through two or more `points`, each point an `[x, y]` pair whose coordinates are numbers or `\"low\"` or `\"high\"` for an end of the axis, with an optional `label` at the last point and `thin` for a quiet line (bands, smoothers, reference lines at one value and spikes); and `z_axis` when the points have depth. Q-Q, P-P, spread-versus-level, scatter, partial regression and loading plots use it."
+msgstr "`points` 中的 `groups` 列出各组，每组包含 `name` 和 `points`（`x`、`y` 以及可选的 `z` 和 `label`）。`lines` 表示直线形式的参考线 `y = intercept + slope x`。如果给出 `anchor` 坐标对 `[a, b]`，请使用 `y = b + slope (x - a)`。只有给出该坐标对时才能指定可选的有限数值 `anchor_correction`。为保留精度，请先将修正值加到纵坐标的增量上，即 `y = b + (anchor_correction + slope (x - a))`。`paths` 表示连接两个或更多点的线，点列由 `points` 给出。每个点都是一个 `[x, y]` 坐标对，坐标可以是数值，也可以用 `\"low\"` 或 `\"high\"` 表示坐标轴的两端。可以用 `label` 标注最后一个点，用 `thin` 绘制细线（用于带状区域、平滑曲线、指定数值处的参考线和针状线）。点有深度时还会包含 `z_axis`。Q-Q 图、P-P 图、离散度与水平图、散点图、偏回归图和载荷图都采用这种结构。"
 
 msgid "`matrix`: `variables`, the axes in order (each with its `title` and `format`), and `groups`, each a `name` and `cases`, each case with its `values` in the order of the variables (`null` where missing) and an optional `label`. GRAPH SCATTERPLOT(MATRIX) uses it, with kind `scatter`."
 msgstr "`matrix`：`variables`，按顺序排列的坐标轴（每个带有 `title` 和 `format`），以及 `groups`，每个带有 `name` 和 `cases`，每个个案带有按变量顺序排列的 `values`（缺失处为 `null`）和可选的 `label`。GRAPH SCATTERPLOT(MATRIX) 使用此形状，类型为 `scatter`。"
@@ -3769,8 +3775,8 @@ msgstr "`title` 是一个字符串，或一个带有 `text` 和 `subtitle` 的�
 msgid "Refused, with a message that names what is not supported: other marks, encodings such as `size` or `shape`, `aggregate`, `bin`, `timeUnit`, a fixed `value` or `datum`, `transform`, `layer`, `facet`, `repeat` and the concatenations, `params`, data from `url` or by `name`, and a Vega (not Vega-Lite) schema."
 msgstr "以下内容会被拒绝，并给出指明不支持之处的消息：其他标记，`size` 或 `shape` 等编码，`aggregate`、`bin`、`timeUnit`，固定的 `value` 或 `datum`，`transform`、`layer`、`facet`、`repeat` 和各种拼接，`params`，来自 `url` 或按 `name` 引用的数据，以及 Vega（而非 Vega-Lite）模式。"
 
-msgid "Limits, for both forms: at most 100 series, 3000 categories, 100000 values (series times categories, points, or rows), strings of 1000 characters and a JSON text of 16 MB. A chart whose parts do not fit together, such as a series with fewer values than there are categories, is refused before anything draws it."
-msgstr "两种形式的限制：最多 100 个系列、3000 个类别、100000 个值（系列数乘以类别数，或点数、行数），字符串最长 1000 个字符，JSON 文本最大 16 MB。各部分不相容的图表，例如某个系列的值少于类别数，会在绘制之前被拒绝。"
+msgid "Limits, for both forms: at most 100 series including value lines, 3000 categories, 100000 values (series times categories, points including path points, or rows), strings of 1000 characters and a JSON text of 16 MB. A chart whose parts do not fit together, such as a series with fewer values than there are categories, is refused before anything draws it."
+msgstr "两种形式都最多允许 100 个系列（含数值参考线）、3000 个类别和 100000 个值（按系列数乘以类别数、点数或行数计算，点数包括路径上的点）。每个字符串最长 1000 个字符，JSON 文本最大 16 MB。如果图表的各部分不匹配，例如某个系列的值少于类别数，程序会在绘制前拒绝该图表。"
 
 msgid "Error"
 msgstr "错误 {#error}"
@@ -3844,17 +3850,14 @@ msgstr "`hint`"
 msgid "a suggestion, such as `\"did you mean FREQUENCIES?\"`"
 msgstr "建议，例如 `\"did you mean FREQUENCIES?\"`"
 
-msgid "More examples:"
-msgstr "更多示例："
+msgid "After an execution error, `commands` also holds the output completed before the failure. The first entry in `errors` is the original failure. A parse error has no command output because execution has not started. The optional `saved_data_files` lists successful data exports in write order, using absolute paths with file handles and aliases resolved. It covers SAVE, SAVE CODEPAGE, SAVE TRANSLATE, EXPORT, SORT CASES OUTFILE, XSAVE, and MATRIX SAVE or MSAVE to files. A write remains in the history if the file is later erased."
+msgstr "执行出错时，`commands` 还会包含出错前已生成的输出。`errors` 的第一项是原始错误。解析出错时执行尚未开始，因此没有命令输出。可选字段 `saved_data_files` 按写入顺序列出成功导出的数据文件，使用解析文件句柄和别名后得到的绝对路径。记录的命令包括 SAVE、SAVE CODEPAGE、SAVE TRANSLATE、EXPORT、SORT CASES OUTFILE、XSAVE，以及写入文件的 MATRIX SAVE 或 MSAVE。即使随后删除了文件，写入记录仍会保留。"
 
-msgid "\"run\""
-msgstr "\"run\""
+msgid "If the working folder is unavailable and a relative output path cannot be resolved, the export stops before writing that file."
+msgstr "如果工作文件夹不可用，导致程序无法解析相对输出路径，导出会在写入该文件之前中止。"
 
-msgid "\"unknown variable agee\""
-msgstr "\"unknown variable agee\""
-
-msgid "\"command\""
-msgstr "\"command\""
+msgid "A parse error can point to an unknown command."
+msgstr "解析错误可能指向一条未知命令。"
 
 msgid "\"unknown command FREQUENCIS\""
 msgstr "\"unknown command FREQUENCIS\""
@@ -5090,6 +5093,9 @@ msgstr "\"mcpServers\""
 msgid "\"statscraft\""
 msgstr "\"statscraft\""
 
+msgid "\"command\""
+msgstr "\"command\""
+
 msgid "\"/usr/bin/statscraft\""
 msgstr "\"/usr/bin/statscraft\""
 
@@ -5355,8 +5361,8 @@ msgstr "在 WSL 中运行、使用 Windows 上 Statscraft 的智能体，可以�
 msgid "`window` names a syntax window of the open window by its id or its name, as `list_syntax_windows` shows them. The syntax window tools work only while the window is open; without it they fail with \"no Statscraft window is running\"."
 msgstr "`window` 用 id 或名称指定打开的窗口中的一个语法窗口，与 `list_syntax_windows` 显示的相同。语法窗口工具只在窗口打开时可用；窗口未打开时，它们会失败并提示 \"no Statscraft window is running\"。"
 
-msgid "A run or check returns the JSON described in [the command line](command-line.md#json-output) as structured content, and the tables and charts as Markdown text with a summary line for apps that show only text. A syntax or run error is a normal result: `ok` is false and `errors` gives the line, column and what was expected, so the agent can fix the syntax and try again. A call the server cannot carry out at all, such as a missing file or a bad argument, is marked as a tool error."
-msgstr "一次运行或检查会以结构化内容返回[命令行](command-line.md#json-output)中介绍的 JSON，并以 Markdown 文本返回表格和图表，附带一行摘要，供只显示文本的应用使用。语法错误或运行错误是正常结果：`ok` 为 false，`errors` 给出行、列和预期的内容，智能体可以据此修正语法并重试。服务器完全无法执行的调用，例如文件缺失或参数错误，会被标记为工具错误。"
+msgid "A run or check returns structured JSON and Markdown tables and charts. A syntax or run error is a normal result with `ok` false. After an execution error, `commands` includes the completed output and `saved_data_files` lists committed data exports if there were any. Any workbook export error follows the original diagnostic in `errors`. A call the server cannot carry out at all, such as a missing file or a bad argument, is marked as a tool error. [Command-line JSON](command-line.md#json-output)"
+msgstr "运行或检查会返回结构化的 JSON，以及 Markdown 格式的表格和图表。语法或运行错误会作为常规结果返回，此时 `ok` 为 false。执行出错时，`commands` 包含已生成的输出。如果已有数据文件成功导出，`saved_data_files` 会列出这些文件。工作簿导出错误会排在 `errors` 中的原始诊断信息之后。如果服务器完全无法执行调用，例如文件不存在或参数有误，该调用会被标记为工具错误。参见[命令行 JSON](command-line.md#json-output)。"
 
 msgid "The server also sends the working loop to the agent when it connects, and offers it as the prompt `analysis`: describe the data first, look up each command, check, run in small steps, read `ok`, `errors` and the warnings, and report the numbers from the result tables instead of computing them."
 msgstr "服务器在连接时还会把工作流程发送给智能体，并以提示词 `analysis` 的形式提供：先描述数据，查阅每条命令，先检查，分小步运行，阅读 `ok`、`errors` 和警告，并报告结果表格中的数字，而不是自行计算。"
@@ -5717,114 +5723,3 @@ msgstr "编写您自己的插件 {#write-your-own}"
 
 msgid "[Writing a plugin](https://github.com/statscrafthq/statscraft/blob/main/docs/developers/plugins.md) describes the JSON a plugin reads and writes, with a small example plugin in Rust."
 msgstr "[编写插件](https://github.com/statscrafthq/statscraft/blob/main/docs/developers/plugins.md)说明了插件读取和写入的 JSON，并附有一个用 Rust 编写的小型示例插件。"
-
-msgid "**Small steps.** A session keeps the data between runs, so an agent works in pieces. A check runs on a copy and writes nothing, and a failed run changes nothing."
-msgstr "**小步推进。** 会话在多次运行之间保留数据，因此智能体可以分步工作。检查在副本上运行，不写入任何内容；运行失败时也不会改变任何内容。"
-
-msgid "Without `--json`, every table is printed as a Markdown table under a `###` title, every chart as a table of its numbers whose caption names the kind of chart, warnings as `warning: line N: COMMAND: message` (the command named once: a message that names it itself, also with a subcommand as in `FACTOR /SAVE:`, keeps that name, and the name of a split group comes after it), then a summary: the dataset loaded, variables added, changed and removed, the case count when it changed, and `ran N command(s)`, with `, session saved` when the session was written."
-msgstr "不加 `--json` 时，每个表格以 Markdown 表格打印在 `###` 标题下，每个图表打印为一个数值表，其说明文字指明图表类型，警告打印为 `warning: line N: COMMAND: message`（命令名只出现一次：本身已提及命令名的消息保留该名称，带子命令时也是如此，如 `FACTOR /SAVE:`，拆分组的名称跟在其后），最后是摘要：加载的数据集，新增、更改和删除的变量，个案数发生变化时的个案数，以及 `ran N command(s)`，会话已写入时再加上 `, session saved`。"
-
-msgid ""
-"```\n"
-"statscraft run job.sps\n"
-"statscraft run -s demo -e \"FREQUENCIES VARIABLES=gender.\"\n"
-"echo \"DESCRIPTIVES VARIABLES=age monthly_spend.\" | statscraft run -s demo -\n"
-"```"
-msgstr ""
-"```\n"
-"statscraft run job.sps\n"
-"statscraft run -s demo -e \"FREQUENCIES VARIABLES=gender.\"\n"
-"echo \"DESCRIPTIVES VARIABLES=age monthly_spend.\" | statscraft run -s demo -\n"
-"```"
-
-msgid "A run is all or nothing. When any command fails, nothing is saved: not the session, not the workbook. Files that `SAVE` wrote before the failing command stay on disk."
-msgstr "一次运行要么全部成功，要么全部不生效。任何命令失败时都不保存任何内容：会话不保存，工作簿也不保存。失败命令之前由 `SAVE` 写入的文件仍留在磁盘上。"
-
-msgid "A run is all or nothing: when one command fails, the session stays as it was. Fix the line and run it again."
-msgstr "一次运行要么全部成功，要么全部不生效：一个命令失败时，会话保持原样。修正该行后再运行一次。"
-
-msgid "The command line prints what it prints for a file session, with `\"session\": \"gui\"`. `saved` is true when the run changed what the window's session keeps (see [Sessions](#sessions-and-line-ranges)); nothing is written to disk unless the syntax says `SAVE`."
-msgstr "命令行打印的内容与文件会话相同，并带有 `\"session\": \"gui\"`。当运行改变了窗口会话保存的内容时，`saved` 为 true（参见[会话](#sessions-and-line-ranges)）；除非语法中有 `SAVE`，否则不会向磁盘写入任何内容。"
-
-msgid "`statscraft run -s demo --json -e \"COMPUTE spend_year = monthly_spend * 12.` followed by a second line `FREQUENCIES VARIABLES=gender.\"` prints (the table rows are shortened here):"
-msgstr "`statscraft run -s demo --json -e \"COMPUTE spend_year = monthly_spend * 12.` 后接第二行 `FREQUENCIES VARIABLES=gender.\"`，打印如下内容（此处表格行已缩短）："
-
-msgid "\"Male\""
-msgstr "\"Male\""
-
-msgid "true when the session file was written (for `gui`: when the run changed the window's session). Always false without a session and for `check`"
-msgstr "会话文件已写入时为 true（对于 `gui`：运行改变了窗口会话时）。没有会话时以及对于 `check` 始终为 false"
-
-msgid "\"Female\""
-msgstr "\"Female\""
-
-msgid "\"Region of residence\""
-msgstr "\"Region of residence\""
-
-msgid "GRAPH, FREQUENCIES (BARCHART, PIECHART, HISTOGRAM), CROSSTABS (BARCHART), EXAMINE (PLOT), ONEWAY (PLOT MEANS), REGRESSION (RESIDUALS, SCATTERPLOT, PARTIALPLOT), LOGISTIC REGRESSION (CLASSPLOT), UNIANOVA and GLM (PLOT), DISCRIMINANT (PLOT), FACTOR (PLOT), CLUSTER (PLOT) and TREE (the tree diagram, PLOT) make charts. A chart is data: its kind, its labels and its numbers, with nothing about colors or layout. Labels follow SET TVARS, TNUMBERS and OVARS as tables do. `statscraft run --json -e \"...\"` with `CROSSTABS /TABLES=region BY gender /BARCHART.` gives (shortened):"
-msgstr "GRAPH、FREQUENCIES（BARCHART、PIECHART、HISTOGRAM）、CROSSTABS（BARCHART）、EXAMINE（PLOT）、ONEWAY（PLOT MEANS）、REGRESSION（RESIDUALS、SCATTERPLOT、PARTIALPLOT）、LOGISTIC REGRESSION（CLASSPLOT）、UNIANOVA 和 GLM（PLOT）、DISCRIMINANT（PLOT）、FACTOR（PLOT）、CLUSTER（PLOT）以及 TREE（树形图，PLOT）会生成图表。图表就是数据：它的类型、标签和数值，不含任何颜色或布局信息。标签与表格一样遵循 SET TVARS、TNUMBERS 和 OVARS。`statscraft run --json -e \"...\"` 配合 `CROSSTABS /TABLES=region BY gender /BARCHART.` 得到（已缩短）："
-
-msgid "\"Region of residence by Gender\""
-msgstr "\"Region of residence by Gender\""
-
-msgid "For a weighted survey file with two multiple response sets, `statscraft describe FILE --json` prints (shortened):"
-msgstr "对于带有两个多重响应集的加权调查文件，`statscraft describe FILE --json` 打印（已缩短）："
-
-msgid "absent when there are none"
-msgstr "没有多重响应集时不出现"
-
-msgid "the user-missing values: up to three values, or a `[low, high]` range"
-msgstr "用户缺失值：最多三个值，或一个 `[low, high]` 范围"
-
-msgid ""
-"```text\n"
-"You can analyze data with Statscraft, a statistics program driven by the established\n"
-"statistics command syntax (COMPUTE, RECODE, FREQUENCIES, CTABLES and so on). Use the `statscraft` command line in the shell.\n"
-"\n"
-"- Start with `statscraft describe <file> --json` to learn the variables, labels and missing values.\n"
-"- Look up syntax with `statscraft help` and `statscraft help <COMMAND>`. Use only commands and\n"
-"  options that the help lists.\n"
-"- Write the syntax to a .sps file. Before running, check it:\n"
-"  `statscraft check -s work --json <file>.sps`.\n"
-"- Run it in steps that keep the data between them:\n"
-"  `statscraft run -s work --json --lines FIRST-LAST <file>.sps`, or\n"
-"  `statscraft run -s work --json -e \"<syntax>\"` for a single command. The session keeps data,\n"
-"  settings, macros and named datasets between runs; `statscraft describe -s work --json` shows them.\n"
-"- Read the JSON. If \"ok\" is false, fix the line and column given in \"errors\" (use \"expected\" and\n"
-"  \"hint\") and run the same lines again; a failed run changes nothing. Read \"warnings\" of every\n"
-"  command and \"changes\" to confirm what happened to the data.\n"
-"- If I have the Statscraft window open, use `-s gui` instead of `-s work`, so I see every result.\n"
-"  Each run that works is added to the syntax window Agent there; with `-s work` it goes to\n"
-"  `.statscraft/sessions/work/syntax.sps`. Tell me where (\"trail\" in the JSON).\n"
-"- Do not write data files unless I ask; nothing is saved to disk without a SAVE command.\n"
-"- Report numbers from the \"tables\" in the JSON; do not compute them yourself.\n"
-"```"
-msgstr ""
-"```text\n"
-"You can analyze data with Statscraft, a statistics program driven by the established\n"
-"statistics command syntax (COMPUTE, RECODE, FREQUENCIES, CTABLES and so on). Use the `statscraft` command line in the shell.\n"
-"\n"
-"- Start with `statscraft describe <file> --json` to learn the variables, labels and missing values.\n"
-"- Look up syntax with `statscraft help` and `statscraft help <COMMAND>`. Use only commands and\n"
-"  options that the help lists.\n"
-"- Write the syntax to a .sps file. Before running, check it:\n"
-"  `statscraft check -s work --json <file>.sps`.\n"
-"- Run it in steps that keep the data between them:\n"
-"  `statscraft run -s work --json --lines FIRST-LAST <file>.sps`, or\n"
-"  `statscraft run -s work --json -e \"<syntax>\"` for a single command. The session keeps data,\n"
-"  settings, macros and named datasets between runs; `statscraft describe -s work --json` shows them.\n"
-"- Read the JSON. If \"ok\" is false, fix the line and column given in \"errors\" (use \"expected\" and\n"
-"  \"hint\") and run the same lines again; a failed run changes nothing. Read \"warnings\" of every\n"
-"  command and \"changes\" to confirm what happened to the data.\n"
-"- If I have the Statscraft window open, use `-s gui` instead of `-s work`, so I see every result.\n"
-"  Each run that works is added to the syntax window Agent there; with `-s work` it goes to\n"
-"  `.statscraft/sessions/work/syntax.sps`. Tell me where (\"trail\" in the JSON).\n"
-"- Do not write data files unless I ask; nothing is saved to disk without a SAVE command.\n"
-"- Report numbers from the \"tables\" in the JSON; do not compute them yourself.\n"
-"```"
-
-msgid "What this means in practice: any program running as you can drive the window, just as it could run `statscraft` itself. Syntax sent to the window can do what syntax can do: read files, and write files with `SAVE` or `AGGREGATE OUTFILE`. The same connection lets a program read and change the text of your syntax windows, open .sps files in new ones, and save a syntax window to a file; saving does not replace another existing file unless the request says so. Treat an agent that can use `-s gui` like an agent that can run commands in your shell."
-msgstr "这在实际中意味着：任何以您的身份运行的程序都可以驱动窗口，正如它也可以直接运行 `statscraft` 一样。发送到窗口的语法可以做语法能做的一切：读取文件，以及用 `SAVE` 或 `AGGREGATE OUTFILE` 写入文件。同一连接还允许程序读取和更改您语法窗口中的文本、在新窗口中打开 .sps 文件，以及将语法窗口保存到文件；除非请求明确要求，保存不会覆盖另一个已存在的文件。请像对待能在您的 shell 中运行命令的智能体一样，对待能使用 `-s gui` 的智能体。"
-
-msgid "The server can do what the command line can do, and nothing more. Syntax can read files, and it can write them with `SAVE`, `AGGREGATE OUTFILE`, `OUTPUT EXPORT` or the `xlsx` argument. `check_syntax` writes nothing; nothing is written without one of those, apart from the read that `GET DATA` records in an OpenStatSpec database and the edits `apply_plan` applies there (below)."
-msgstr "服务器能做的就是命令行能做的，仅此而已。语法可以读取文件，也可以用 `SAVE`、`AGGREGATE OUTFILE`、`OUTPUT EXPORT` 或 `xlsx` 参数写入文件。`check_syntax` 不写入任何内容；没有上述方式之一，就不会写入任何内容，`GET DATA` 在 OpenStatSpec 数据库中记录的读取和 `apply_plan` 在那里应用的编辑（见下文）除外。"
