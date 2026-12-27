@@ -89,11 +89,11 @@ msgstr "**Debian 和 Ubuntu：** `sudo apt install ./statscraft_X_amd64.deb`"
 msgid "**Other Linux:** unpack the `.tar.gz` into `~/.local` ([the steps](install.md#other-linux))."
 msgstr "**其他 Linux：** 将 `.tar.gz` 解压到 `~/.local`（[具体步骤](install.md#other-linux)）。"
 
-msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.73.0/CONTRIBUTING.md#build-from-source)."
-msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.73.0/CONTRIBUTING.md#build-from-source)。"
+msgid "On Linux the programs need glibc 2.39 or newer: Ubuntu 24.04, Debian 13 or Fedora 40, or any later version. On an older system, [build from source](https://github.com/statscrafthq/statscraft/blob/v0.73.1/CONTRIBUTING.md#build-from-source)."
+msgstr "在 Linux 上，这些程序需要 glibc 2.39 或更新版本：Ubuntu 24.04、Debian 13 或 Fedora 40，或任何更新的版本。在较旧的系统上，请[从源代码构建](https://github.com/statscrafthq/statscraft/blob/v0.73.1/CONTRIBUTING.md#build-from-source)。"
 
-msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.0/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
-msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.0/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
+msgid "Then open **Statscraft** from your applications menu, or check the command line with `statscraft --version`. To try it on invented data, use the sample file in [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.1/docs/sample) and follow [Getting started](getting-started.md). [Install and update](install.md) has every step, uninstalling and updates."
+msgstr "然后从应用程序菜单打开 **Statscraft**，或者用 `statscraft --version` 检查命令行。如需在虚构数据上试用，请使用 [docs/sample](https://github.com/statscrafthq/statscraft/tree/v0.73.1/docs/sample) 中的示例文件，并按照[入门](getting-started.md)操作。[安装与更新](install.md)包含所有步骤，以及卸载和更新方法。"
 
 msgid "Why use it with an AI agent"
 msgstr "为什么与 AI 智能体一起使用 {#why-use-it-with-an-ai-agent}"
@@ -140,8 +140,8 @@ msgstr "[命令页面](commands/index.md)列出了全部命令。"
 msgid "Statscraft is an independent project. It is not affiliated with or endorsed by the makers of other statistics software or the ArtCraft suite. Product names are trademarks of their owners."
 msgstr "Statscraft 是一个独立项目，与其他统计软件的开发商及 ArtCraft 套件均无关联，也未获得其认可。产品名称是其各自所有者的商标。"
 
-msgid "Status: early development. The [MITNC-1.0 license](https://github.com/statscrafthq/statscraft/blob/v0.73.0/LICENSE) grants MIT-style permissions but excludes Anthropic and the other parties listed in Section 2."
-msgstr "Statscraft 处于早期开发阶段。[MITNC-1.0 许可证](https://github.com/statscrafthq/statscraft/blob/v0.73.0/LICENSE) 授予与 MIT 许可证类似的权限，但不向 Anthropic 和第 2 条列出的其他主体授权。"
+msgid "Status: early development. The [MITNC-1.0 license](https://github.com/statscrafthq/statscraft/blob/v0.73.1/LICENSE) grants MIT-style permissions but excludes Anthropic and the other parties listed in Section 2."
+msgstr "Statscraft 处于早期开发阶段。[MITNC-1.0 许可证](https://github.com/statscrafthq/statscraft/blob/v0.73.1/LICENSE) 授予与 MIT 许可证类似的权限，但不向 Anthropic 和第 2 条列出的其他主体授权。"
 
 msgid "This page takes you from installing Statscraft to an Excel workbook with a custom table. You work in the window, with a sample file you download below. At the end you see the same work on the command line."
 msgstr "本页带您从安装 Statscraft 开始，直到得到一个含自定义表格的 Excel 工作簿。您在窗口中操作，使用下面下载的示例文件。最后，您会看到在命令行上完成同样的工作。"
